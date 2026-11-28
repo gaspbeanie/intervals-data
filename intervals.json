@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T14:03:27.104375",
+  "generated_at": "2026-11-28T21:40:00.529791",
   "schema_version": 1,
   "version": "3.139",
   "script_hash": "643c6e9c8b36",
@@ -3031,6 +3031,90 @@
         }
       ],
       "zone_basis": "power"
+    },
+    {
+      "activity_id": "i215798050",
+      "date": "2026-11-28",
+      "start_datetime": "2026-11-28T17:38:07",
+      "type": "VirtualRide",
+      "name": "ZTPL Jesie\u0144 2: ITT London (A)",
+      "interval_summary": [
+        "1x 57m1s 309w",
+        "1x 2m5s 346w"
+      ],
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1311,
+          "moving_secs": 1311,
+          "start_secs": 0,
+          "end_secs": 1311,
+          "avg_power": 132,
+          "max_power": 374,
+          "avg_hr": 101,
+          "max_hr": 141,
+          "min_hr": 56,
+          "avg_cadence": 68.20666,
+          "zone": 1,
+          "w_bal_start": 22700,
+          "w_bal_end": 22699,
+          "training_load": 11.91526
+        },
+        {
+          "type": "WORK",
+          "label": "3421s@309w78rpm",
+          "duration_secs": 3421,
+          "moving_secs": 3421,
+          "start_secs": 1311,
+          "end_secs": 4732,
+          "avg_power": 309,
+          "max_power": 371,
+          "avg_hr": 159,
+          "max_hr": 168,
+          "min_hr": 112,
+          "avg_cadence": 77.976616,
+          "zone": 4,
+          "w_bal_start": 22698,
+          "w_bal_end": 9679,
+          "training_load": 94.41569
+        },
+        {
+          "type": "WORK",
+          "label": "125s@346w77rpm",
+          "duration_secs": 125,
+          "moving_secs": 125,
+          "start_secs": 4732,
+          "end_secs": 4857,
+          "avg_power": 346,
+          "max_power": 434,
+          "avg_hr": 167,
+          "max_hr": 170,
+          "min_hr": 166,
+          "avg_cadence": 77.48,
+          "zone": 5,
+          "w_bal_start": 9664,
+          "w_bal_end": 5070,
+          "training_load": 4.1767836
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 313,
+          "moving_secs": 313,
+          "start_secs": 4857,
+          "end_secs": 5170,
+          "avg_power": 80,
+          "max_power": 345,
+          "avg_hr": 118,
+          "max_hr": 170,
+          "min_hr": 97,
+          "avg_cadence": 74.028755,
+          "zone": 1,
+          "w_bal_start": 5035,
+          "w_bal_end": 21968,
+          "training_load": 2.0628724
+        }
+      ],
+      "zone_basis": "power"
     }
   ],
   "fetch_state": {
@@ -3214,12 +3298,11 @@
         "source_icu_sync_date": "2026-11-25T17:37:58.202+00:00"
       },
       "streams": {
-        "attempts": 9,
+        "attempts": 10,
         "first_seen": "2026-11-25T20:06:53.857465",
-        "last_attempt": "2026-11-28T14:03:27.104375",
-        "status": "pending",
-        "reason": "no_data",
-        "next_retry_at": "2026-11-28T14:33:27.104375"
+        "last_attempt": "2026-11-28T21:40:00.529791",
+        "status": "tombstone",
+        "reason": "retry_expired"
       }
     },
     "i214864489": {
@@ -3234,12 +3317,12 @@
         "source_icu_sync_date": "2026-11-26T10:01:32.441+00:00"
       },
       "streams": {
-        "attempts": 7,
+        "attempts": 8,
         "first_seen": "2026-11-26T12:14:01.445738",
-        "last_attempt": "2026-11-28T14:03:27.104375",
+        "last_attempt": "2026-11-28T21:40:00.529791",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-11-28T14:33:27.104375"
+        "next_retry_at": "2026-11-28T22:10:00.529791"
       }
     },
     "i215430150": {
@@ -3254,12 +3337,31 @@
         "source_icu_sync_date": "2026-11-27T17:46:43.934+00:00"
       },
       "streams": {
-        "attempts": 3,
+        "attempts": 4,
         "first_seen": "2026-11-27T22:38:03.972924",
-        "last_attempt": "2026-11-28T14:03:27.104375",
+        "last_attempt": "2026-11-28T21:40:00.529791",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-11-28T14:08:27.104375"
+        "next_retry_at": "2026-11-28T21:45:00.529791"
+      }
+    },
+    "i215798050": {
+      "date": "2026-11-28",
+      "intervals": {
+        "attempts": 1,
+        "first_seen": "2026-11-28T21:40:00.529791",
+        "last_attempt": "2026-11-28T21:40:00.529791",
+        "status": "ok",
+        "reason": "ok",
+        "source_icu_sync_date": "2026-11-28T18:12:16.085+00:00"
+      },
+      "streams": {
+        "attempts": 1,
+        "first_seen": "2026-11-28T21:40:00.529791",
+        "last_attempt": "2026-11-28T21:40:00.529791",
+        "status": "pending",
+        "reason": "no_data",
+        "next_retry_at": "2026-11-28T21:45:00.529791"
       }
     }
   }
