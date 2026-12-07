@@ -1,90 +1,11 @@
 {
-  "generated_at": "2026-12-06T17:47:20.672469",
+  "generated_at": "2026-12-07T00:05:06.504853",
   "schema_version": 1,
   "version": "3.139",
   "script_hash": "643c6e9c8b36",
   "scan_hours": 72,
   "retention_days": 14,
   "activities": [
-    {
-      "activity_id": "i213060732",
-      "date": "2026-11-22",
-      "start_datetime": "2026-11-22T07:14:41",
-      "type": "TrailRun",
-      "name": "Bieg 25\u2032",
-      "interval_summary": [
-        "4x 6m34s 112bpm",
-        "1x 47s 106bpm"
-      ],
-      "intervals": [
-        {
-          "type": "WORK",
-          "label": "394s@112bpm79rpm",
-          "duration_secs": 389,
-          "moving_secs": 389,
-          "start_secs": 0,
-          "end_secs": 389,
-          "avg_hr": 110,
-          "max_hr": 125,
-          "min_hr": 58,
-          "avg_cadence": 77.362465,
-          "zone": 1
-        },
-        {
-          "type": "WORK",
-          "label": "394s@112bpm79rpm",
-          "duration_secs": 382,
-          "moving_secs": 382,
-          "start_secs": 389,
-          "end_secs": 771,
-          "avg_hr": 107,
-          "max_hr": 119,
-          "min_hr": 102,
-          "avg_cadence": 80.426704,
-          "zone": 1
-        },
-        {
-          "type": "WORK",
-          "label": "394s@112bpm79rpm",
-          "duration_secs": 412,
-          "moving_secs": 412,
-          "start_secs": 771,
-          "end_secs": 1183,
-          "avg_hr": 114,
-          "max_hr": 122,
-          "min_hr": 102,
-          "avg_cadence": 79.043686,
-          "zone": 1
-        },
-        {
-          "type": "WORK",
-          "label": "394s@112bpm79rpm",
-          "duration_secs": 393,
-          "moving_secs": 393,
-          "start_secs": 1183,
-          "end_secs": 1576,
-          "avg_hr": 115,
-          "max_hr": 130,
-          "min_hr": 106,
-          "avg_cadence": 78.8855,
-          "zone": 1
-        },
-        {
-          "type": "WORK",
-          "label": "47s@106bpm79rpm",
-          "duration_secs": 47,
-          "moving_secs": 47,
-          "start_secs": 1576,
-          "end_secs": 1623,
-          "avg_hr": 106,
-          "max_hr": 108,
-          "min_hr": 106,
-          "avg_cadence": 79.0,
-          "zone": 1
-        }
-      ],
-      "zone_basis": "hr"
-    },
     {
       "activity_id": "i213740709",
       "date": "2026-11-23",
@@ -3176,25 +3097,6 @@
     }
   ],
   "fetch_state": {
-    "i213060732": {
-      "date": "2026-11-22",
-      "paired_planned": true,
-      "intervals": {
-        "attempts": 1,
-        "first_seen": "2026-11-22T14:51:19.710322",
-        "last_attempt": "2026-11-22T14:51:19.710322",
-        "status": "ok",
-        "reason": "ok",
-        "source_icu_sync_date": "2026-11-22T06:42:32.978+00:00"
-      },
-      "streams": {
-        "attempts": 9,
-        "first_seen": "2026-11-22T14:51:19.710322",
-        "last_attempt": "2026-11-25T10:23:31.858487",
-        "status": "tombstone",
-        "reason": "retry_expired"
-      }
-    },
     "i213740709": {
       "date": "2026-11-23",
       "paired_planned": true,
@@ -3415,12 +3317,12 @@
         "source_icu_sync_date": "2026-12-04T15:55:04.635+00:00"
       },
       "streams": {
-        "attempts": 7,
+        "attempts": 8,
         "first_seen": "2026-12-04T18:55:31.033158",
-        "last_attempt": "2026-12-06T17:47:20.672469",
+        "last_attempt": "2026-12-07T00:05:06.504853",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-06T18:17:20.672469"
+        "next_retry_at": "2026-12-07T00:35:06.504853"
       }
     },
     "i218751447": {
@@ -3434,12 +3336,12 @@
         "source_icu_sync_date": "2026-12-05T17:39:35.744+00:00"
       },
       "streams": {
-        "attempts": 4,
+        "attempts": 5,
         "first_seen": "2026-12-05T18:53:58.152985",
-        "last_attempt": "2026-12-06T17:47:20.672469",
+        "last_attempt": "2026-12-07T00:05:06.504853",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-06T17:52:20.672469"
+        "next_retry_at": "2026-12-07T00:10:06.504853"
       }
     },
     "i218896577": {
@@ -3454,12 +3356,12 @@
         "source_icu_sync_date": "2026-12-06T07:04:07.526+00:00"
       },
       "streams": {
-        "attempts": 2,
+        "attempts": 3,
         "first_seen": "2026-12-06T08:44:17.400288",
-        "last_attempt": "2026-12-06T17:47:20.672469",
+        "last_attempt": "2026-12-07T00:05:06.504853",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-06T17:52:20.672469"
+        "next_retry_at": "2026-12-07T00:10:06.504853"
       }
     },
     "i219143413": {
@@ -3474,12 +3376,12 @@
         "source_icu_sync_date": "2026-12-06T17:10:37.639+00:00"
       },
       "streams": {
-        "attempts": 1,
+        "attempts": 2,
         "first_seen": "2026-12-06T17:47:20.672469",
-        "last_attempt": "2026-12-06T17:47:20.672469",
+        "last_attempt": "2026-12-07T00:05:06.504853",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-06T17:52:20.672469"
+        "next_retry_at": "2026-12-07T00:10:06.504853"
       }
     }
   }
