@@ -71,7 +71,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-07T00:05:07.470799",
+    "last_updated": "2026-12-07T07:53:33.801056",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.139"
@@ -107,21 +107,21 @@
     "priority": 3,
     "signals": {
       "hrv": {
-        "status": "unavailable",
-        "value": null,
-        "baseline_7d": 53.2,
-        "delta_pct": null
+        "status": "green",
+        "value": 62.0,
+        "baseline_7d": 54.4,
+        "delta_pct": 14.0
       },
       "rhr": {
         "status": "green",
-        "value": 41,
-        "baseline_7d": 41.4,
-        "delta_bpm": -0.4
+        "value": 40,
+        "baseline_7d": 41.3,
+        "delta_bpm": -1.3
       },
       "sleep": {
-        "status": "unavailable",
-        "hours": null,
-        "quality": null
+        "status": "green",
+        "hours": 9.95,
+        "quality": 2
       },
       "acwr": {
         "status": "green",
@@ -131,9 +131,9 @@
         "current_day_load_included": false
       },
       "ri": {
-        "status": "unavailable",
-        "value": null,
-        "value_yesterday": 1.25
+        "status": "green",
+        "value": 1.18,
+        "value_yesterday": 1.22
       },
       "tsb": {
         "status": "green",
@@ -141,10 +141,10 @@
       }
     },
     "signal_summary": {
-      "green": 3,
+      "green": 6,
       "amber": 0,
       "red": 0,
-      "unavailable": 3
+      "unavailable": 0
     },
     "phase_context": {
       "phase": "Build",
@@ -154,7 +154,7 @@
     },
     "race_week_defers": false,
     "modification": null,
-    "reason": "P3 green light. 3 green, 0 amber (threshold 3), 0 red.",
+    "reason": "P3 green light. 6 green, 0 amber (threshold 3), 0 red.",
     "alarm_refs": []
   },
   "health_context": {
@@ -277,12 +277,12 @@
           "unit": "kg"
         }
       },
-      "resting_hr": 41,
-      "hrv": null,
-      "sleep_quality": null,
-      "sleep_hours": null,
-      "sleep_formatted": null,
-      "sleep_score": null,
+      "resting_hr": 40,
+      "hrv": 62.0,
+      "sleep_quality": 2,
+      "sleep_hours": 9.95,
+      "sleep_formatted": "9h57m",
+      "sleep_score": 88.0,
       "fatigue": null,
       "soreness": null,
       "stress": null,
@@ -299,7 +299,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": null,
+      "steps": 87,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -324,14 +324,14 @@
     }
   },
   "derived_metrics": {
-    "recovery_index": null,
-    "recovery_index_yesterday": 1.25,
-    "hrv_baseline_7d": 53.2,
-    "rhr_baseline_7d": 41.4,
-    "hrv_baseline_28d": 57.1,
-    "rhr_baseline_28d": 39.8,
-    "latest_hrv": null,
-    "latest_rhr": 41,
+    "recovery_index": 1.18,
+    "recovery_index_yesterday": 1.22,
+    "hrv_baseline_7d": 54.4,
+    "rhr_baseline_7d": 41.3,
+    "hrv_baseline_28d": 57.3,
+    "rhr_baseline_28d": 39.7,
+    "latest_hrv": 62.0,
+    "latest_rhr": 40,
     "acwr": 0.85,
     "acwr_interpretation": "optimal",
     "acwr_scope": "live_retrospective",
@@ -354,7 +354,7 @@
     "multi_sport_detected": true,
     "strain": 719.0,
     "stress_tolerance": 3.9,
-    "load_recovery_ratio": null,
+    "load_recovery_ratio": 3.3,
     "tss_7d_total": 391.0,
     "tss_28d_total": 1846.0,
     "zone_distribution_7d": {
@@ -669,14 +669,14 @@
           "weeks_available": 4
         },
         "stream_2": {
-          "planned_tss_delta": 0.63,
-          "hard_sessions_planned": 3,
+          "planned_tss_delta": 0.91,
+          "hard_sessions_planned": 4,
           "current_week_hard_days_completed": 0,
-          "current_week_hard_days_total": 3,
+          "current_week_hard_days_total": 4,
           "race_proximity": 5,
-          "next_week_load": null,
-          "plan_coverage_current_week": 0.75,
-          "plan_coverage_next_week": 0.12
+          "next_week_load": 0.77,
+          "plan_coverage_current_week": 1.25,
+          "plan_coverage_next_week": 0.88
         },
         "data_quality": "good",
         "stream_agreement": null
@@ -709,9 +709,9 @@
     "p_max": 967,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-07T00:05:07.469838",
+    "calculation_timestamp": "2026-12-07T07:53:33.800023",
     "data_quality": {
-      "hrv_data_points": 6,
+      "hrv_data_points": 7,
       "rhr_data_points": 7,
       "activities_7d": 10,
       "activities_28d": 30,
@@ -3278,13 +3278,13 @@
       "display": {
         "weight": null
       },
-      "resting_hr": 41,
-      "hrv_rmssd": null,
+      "resting_hr": 40,
+      "hrv_rmssd": 62.0,
       "hrv_sdnn": null,
-      "sleep_hours": null,
-      "sleep_formatted": null,
-      "sleep_quality": null,
-      "sleep_score": null,
+      "sleep_hours": 9.95,
+      "sleep_formatted": "9h57m",
+      "sleep_quality": 2,
+      "sleep_score": 88.0,
       "mental_energy": null,
       "avg_sleeping_hr": null,
       "vo2max": null,
@@ -3304,7 +3304,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": null,
+      "steps": 87,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -3316,6 +3316,19 @@
     }
   ],
   "planned_workouts": [
+    {
+      "id": 165353578,
+      "date": "2026-12-07",
+      "name": "Wolne",
+      "type": "NOTE",
+      "sport_type": null,
+      "planned_tss": null,
+      "duration_hours": 0.0,
+      "duration_formatted": "0s",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description": "Dzie\u0144 wolny (pn po sobotnim wy\u015bcigu i niedzieli bieg+si\u0142ownia+heat)."
+    },
     {
       "id": 157183920,
       "date": "2026-12-08",
@@ -3385,6 +3398,19 @@
       "description": "Po biegu i si\u0142owni. Heat training na trena\u017cerze. Z2 61\u201366% FTP 307 (187\u2013203 W), granica VE <87.\n\nWarmup\n- 5m ramp 31-61% intensity=warmup\n\nMain Set 1x\n- 50m 61-66% intensity=interval\n\nCooldown\n- 5m ramp 61-31% intensity=cooldown"
     },
     {
+      "id": 165353581,
+      "date": "2026-12-11",
+      "name": "Z2 + opener (g\u00f3ry)",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 71,
+      "duration_hours": 1.5,
+      "duration_formatted": "1h30m",
+      "workout_summary": "5m [target not shown] | [repeat not summarized] | 2\u00d7(3m [target not shown] + 3m [target not shown]) | 2\u00d7(15s [target not shown] + 2m [target not shown]) | [repeat not summarized] | 5m [target not shown]",
+      "has_terrain": false,
+      "description": "D-1 przed Power to the Tower (44,7 km / 1452 m, d\u0142ugie podjazdy). Z2 62\u201366% FTP 310 (192\u2013205 W), granica VE <87. Opener pod d\u0142ugie wspinanie: 2\u00d73\u2032 przy 105% FTP (325 W) + 2\u00d715\u2033.\n\nWarmup\n- 5m ramp 31-62% intensity=warmup\n\nMain Set 1x\n- 45m 62-66% intensity=interval\n\nMain Set 2x\n- 3m 105% intensity=interval\n- 3m 55% intensity=recovery\n\nMain Set 2x\n- 15s 150% intensity=interval\n- 2m 55% intensity=recovery\n\nMain Set 1x\n- 18m30s 62-66% intensity=interval\n\nCooldown\n- 5m ramp 66-33% intensity=cooldown"
+    },
+    {
       "id": 148870642,
       "date": "2026-12-12",
       "name": "ZTPL Jesie\u0144 4: Watopia Power to the Tower (A)",
@@ -3398,6 +3424,138 @@
       "description": "Kat. A: Power to the Tower | 44,7 km | 1452 m\nhttps://zwiftinsider.com/route/power-to-the-tower/\nCzas szacunkowy [d]: 1:30-1:45\nGeneralna pr\u00f3ba przed GMP (D-8): pacing, flask, HR 170."
     },
     {
+      "id": 165353582,
+      "date": "2026-12-13",
+      "name": "Bieg 25\u2032",
+      "type": "WORKOUT",
+      "sport_type": "Run",
+      "planned_tss": 16,
+      "duration_hours": 0.42,
+      "duration_formatted": "25m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "start_time": "10:00",
+      "description": "Spokojnie 25\u2032. Kostka L: przy b\u00f3lu >3/10 przerwij.\n\nMain Set 1x\n- 25m Z1 HR intensity=warmup"
+    },
+    {
+      "id": 165353584,
+      "date": "2026-12-13",
+      "name": "Si\u0142ownia",
+      "type": "WORKOUT",
+      "sport_type": "WeightTraining",
+      "planned_tss": null,
+      "duration_hours": 1.0,
+      "duration_formatted": "1h",
+      "workout_summary": null,
+      "has_terrain": false,
+      "start_time": "10:45",
+      "description": "Ci\u0119\u017cko, ma\u0142o powt\u00f3rze\u0144, RPE 7\u20138, bez upadku. Dzie\u0144 po wy\u015bcigu; jutro wolne. Ostatnia ci\u0119\u017cka si\u0142ownia przed GMP (D-7)."
+    },
+    {
+      "id": 165353586,
+      "date": "2026-12-13",
+      "name": "Z2 1 h heat (po biegu i si\u0142owni)",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 38,
+      "duration_hours": 1.0,
+      "duration_formatted": "1h",
+      "workout_summary": null,
+      "has_terrain": false,
+      "start_time": "12:00",
+      "description": "Dzie\u0144 po wy\u015bcigu, po biegu i si\u0142owni. Heat training na trena\u017cerze. Z2 62\u201366% FTP 310 (192\u2013205 W), granica VE <87.\n\nWarmup\n- 5m ramp 31-62% intensity=warmup\n\nMain Set 1x\n- 50m 62-66% intensity=interval\n\nCooldown\n- 5m ramp 62-31% intensity=cooldown"
+    },
+    {
+      "id": 165353947,
+      "date": "2026-12-14",
+      "name": "Wolne",
+      "type": "NOTE",
+      "sport_type": null,
+      "planned_tss": null,
+      "duration_hours": 0.0,
+      "duration_formatted": "0s",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description": "Dzie\u0144 wolny. Tydzie\u0144 startowy GMP (20 XII): obj\u0119to\u015b\u0107 w d\u00f3\u0142, intensywno\u015b\u0107 zostaje. Zasada rosn\u0105cego TSS ko\u0144czy si\u0119 na tygodniu 50."
+    },
+    {
+      "id": 165353948,
+      "date": "2026-12-15",
+      "name": "HIDIT mod (D-5)",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 102,
+      "duration_hours": 1.57,
+      "duration_formatted": "1h34m10s",
+      "workout_summary": "5m [target not shown] | 20m [target not shown] | 3\u00d7(30s [target not shown] + 1m [target not shown]) | [repeat not summarized] | [repeat not summarized] | 5\u00d7(30s [target not shown] + 20s [target not shown]) | [repeat not summarized] | [repeat not summarized] | 5\u00d7(30s [target not shown] + 20s [target not shown]) | 13m [target not shown] | 5m [target not shown]",
+      "has_terrain": false
+    },
+    {
+      "id": 165353949,
+      "date": "2026-12-16",
+      "name": "Bieg 25\u2032",
+      "type": "WORKOUT",
+      "sport_type": "Run",
+      "planned_tss": 16,
+      "duration_hours": 0.42,
+      "duration_formatted": "25m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "start_time": "16:00",
+      "description_preview": "Spokojnie 25\u2032. Kostka L: przy b\u00f3lu >3/10 przerwij.\nMain Set 1x\n- 25m Z1 HR intensity=warmup"
+    },
+    {
+      "id": 165353950,
+      "date": "2026-12-16",
+      "name": "Z2 1 h heat (ostatni przed GMP)",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 38,
+      "duration_hours": 1.0,
+      "duration_formatted": "1h",
+      "workout_summary": null,
+      "has_terrain": false,
+      "start_time": "17:00",
+      "description_preview": "Ostatnia sesja heat przed GMP (D-4). Bez si\u0142owni w tygodniu startowym. Z2 62\u201366% FTP 310 (192\u2013205 W), granica VE <87.\nWarmup\n- 5m ramp 31-62% intensity=warmup"
+    },
+    {
+      "id": 165353951,
+      "date": "2026-12-17",
+      "name": "Ostatnia jako\u015b\u0107: 3\u00d75\u2032 pr\u00f3g (D-3)",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 85,
+      "duration_hours": 1.5,
+      "duration_formatted": "1h30m",
+      "workout_summary": "5m [target not shown] | [repeat not summarized] | 3\u00d7(5m [target not shown] + 5m [target not shown]) | [repeat not summarized] | 5m [target not shown]",
+      "has_terrain": false
+    },
+    {
+      "id": 165353952,
+      "date": "2026-12-18",
+      "name": "Z1 45\u2032 lub wolne (D-2)",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 21,
+      "duration_hours": 0.75,
+      "duration_formatted": "45m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description_preview": "D-2: lekko albo wolne \u2014 wed\u0142ug samopoczucia. Z1 50\u201355% FTP (155\u2013170 W).\nMain Set 1x\n- 45m 50-55% intensity=recovery"
+    },
+    {
+      "id": 165353953,
+      "date": "2026-12-19",
+      "name": "Opener przed GMP (D-1)",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 50,
+      "duration_hours": 1.0,
+      "duration_formatted": "1h",
+      "workout_summary": "5m [target not shown] | [repeat not summarized] | 2\u00d7(3m [target not shown] + 3m [target not shown]) | 2\u00d7(15s [target not shown] + 2m [target not shown]) | [repeat not summarized] | 5m [target not shown]",
+      "has_terrain": false
+    },
+    {
       "id": 148870706,
       "date": "2026-12-20",
       "name": "GMP zwift",
@@ -3408,24 +3566,24 @@
       "duration_formatted": "0s",
       "workout_summary": null,
       "has_terrain": false,
-      "description_preview": null
+      "description_preview": "G\u00f3rskie Mistrzostwa Polski na Zwift (cel B). Trasa i czas: DO UZUPE\u0141NIENIA (>2 h, g\u00f3ry).\nPRZED: bikarbonat 90\u2032 przed, kofeina 200 mg 60\u2032 przed. Rozgrzewka min. 25\u2032 z 2\u20133 akcentami (nie jak 5 XII).\nPACING: SUFIT HR 170 przez pierwsze 20\u2032 \u2014 bez wyj\u0105tk\u00f3w, nawet kosztem grupy. Po odpadni\u0119ciu: cel zast\u0119pczy \u2014 w\u0142asne tempo, VE <160, moc na ostatnim podje\u017adzie jako % pierwszego."
     }
   ],
   "workout_summary_stats": {
-    "attempted": 4,
-    "success": 2,
-    "patternA": 2,
+    "attempted": 13,
+    "success": 6,
+    "patternA": 6,
     "patternB": 0,
-    "bail_no_workout_doc": 2,
-    "bail_no_match": 2
+    "bail_no_workout_doc": 4,
+    "bail_no_match": 7
   },
   "weekly_summary": {
     "total_training_hours": 8.57,
     "total_training_formatted": "8h33m",
     "total_tss": 391,
     "activities_count": 10,
-    "avg_hrv": 53.2,
-    "avg_resting_hr": 41.4
+    "avg_hrv": 54.4,
+    "avg_resting_hr": 41.3
   },
   "race_calendar": {
     "next_race": {
