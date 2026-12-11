@@ -1,90 +1,11 @@
 {
-  "generated_at": "2026-12-10T08:11:40.426722",
+  "generated_at": "2026-12-11T01:55:03.153680",
   "schema_version": 1,
   "version": "3.139",
   "script_hash": "643c6e9c8b36",
   "scan_hours": 72,
   "retention_days": 14,
   "activities": [
-    {
-      "activity_id": "i214864489",
-      "date": "2026-11-26",
-      "start_datetime": "2026-11-26T10:33:37",
-      "type": "TrailRun",
-      "name": "Bieg 25\u2032",
-      "interval_summary": [
-        "4x 6m25s 116bpm",
-        "1x 17s 117bpm"
-      ],
-      "intervals": [
-        {
-          "type": "WORK",
-          "label": "385s@116bpm77rpm",
-          "duration_secs": 366,
-          "moving_secs": 366,
-          "start_secs": 0,
-          "end_secs": 366,
-          "avg_hr": 106,
-          "max_hr": 126,
-          "min_hr": 61,
-          "avg_cadence": 74.92896,
-          "zone": 1
-        },
-        {
-          "type": "WORK",
-          "label": "385s@116bpm77rpm",
-          "duration_secs": 387,
-          "moving_secs": 387,
-          "start_secs": 366,
-          "end_secs": 753,
-          "avg_hr": 121,
-          "max_hr": 130,
-          "min_hr": 108,
-          "avg_cadence": 78.17829,
-          "zone": 1
-        },
-        {
-          "type": "WORK",
-          "label": "385s@116bpm77rpm",
-          "duration_secs": 414,
-          "moving_secs": 414,
-          "start_secs": 753,
-          "end_secs": 1167,
-          "avg_hr": 120,
-          "max_hr": 131,
-          "min_hr": 107,
-          "avg_cadence": 77.4058,
-          "zone": 1
-        },
-        {
-          "type": "WORK",
-          "label": "385s@116bpm77rpm",
-          "duration_secs": 372,
-          "moving_secs": 372,
-          "start_secs": 1167,
-          "end_secs": 1539,
-          "avg_hr": 115,
-          "max_hr": 123,
-          "min_hr": 108,
-          "avg_cadence": 77.91398,
-          "zone": 1
-        },
-        {
-          "type": "WORK",
-          "label": "17s@117bpm79rpm",
-          "duration_secs": 17,
-          "moving_secs": 17,
-          "start_secs": 1539,
-          "end_secs": 1556,
-          "avg_hr": 117,
-          "max_hr": 118,
-          "min_hr": 117,
-          "avg_cadence": 78.76471,
-          "zone": 1
-        }
-      ],
-      "zone_basis": "hr"
-    },
     {
       "activity_id": "i215430150",
       "date": "2026-11-27",
@@ -2892,28 +2813,37 @@
         }
       ],
       "zone_basis": "hr"
+    },
+    {
+      "activity_id": "i220955534",
+      "date": "2026-12-10",
+      "start_datetime": "2026-12-10T17:56:10",
+      "type": "VirtualRide",
+      "name": "Z2 1 h heat (po biegu i si\u0142owni)",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 3606,
+          "moving_secs": 3606,
+          "start_secs": 0,
+          "end_secs": 3606,
+          "avg_power": 149,
+          "max_power": 332,
+          "avg_hr": 122,
+          "max_hr": 140,
+          "min_hr": 72,
+          "avg_cadence": 76.85219,
+          "zone": 1,
+          "w_bal_start": 22700,
+          "w_bal_end": 22699,
+          "training_load": 27.68921
+        }
+      ],
+      "zone_basis": "power"
     }
   ],
   "fetch_state": {
-    "i214864489": {
-      "date": "2026-11-26",
-      "paired_planned": true,
-      "intervals": {
-        "attempts": 1,
-        "first_seen": "2026-11-26T12:14:01.445738",
-        "last_attempt": "2026-11-26T12:14:01.445738",
-        "status": "ok",
-        "reason": "ok",
-        "source_icu_sync_date": "2026-11-26T10:01:32.441+00:00"
-      },
-      "streams": {
-        "attempts": 10,
-        "first_seen": "2026-11-26T12:14:01.445738",
-        "last_attempt": "2026-11-29T11:47:15.970697",
-        "status": "tombstone",
-        "reason": "retry_expired"
-      }
-    },
     "i215430150": {
       "date": "2026-11-27",
       "paired_planned": true,
@@ -3132,12 +3062,11 @@
         "source_icu_sync_date": "2026-12-07T16:28:11.491+00:00"
       },
       "streams": {
-        "attempts": 6,
+        "attempts": 7,
         "first_seen": "2026-12-07T21:42:59.486776",
-        "last_attempt": "2026-12-10T08:11:40.426722",
-        "status": "pending",
-        "reason": "no_data",
-        "next_retry_at": "2026-12-10T08:16:40.426722"
+        "last_attempt": "2026-12-11T01:55:03.153680",
+        "status": "tombstone",
+        "reason": "retry_expired"
       }
     },
     "i220012383": {
@@ -3152,12 +3081,12 @@
         "source_icu_sync_date": "2026-12-08T16:55:01.203+00:00"
       },
       "streams": {
-        "attempts": 4,
+        "attempts": 5,
         "first_seen": "2026-12-08T19:43:21.685344",
-        "last_attempt": "2026-12-10T08:11:40.426722",
+        "last_attempt": "2026-12-11T01:55:03.153680",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-10T08:16:40.426722"
+        "next_retry_at": "2026-12-11T02:00:03.153680"
       }
     },
     "i220494271": {
@@ -3171,12 +3100,12 @@
         "source_icu_sync_date": "2026-12-09T17:44:34.963+00:00"
       },
       "streams": {
-        "attempts": 2,
+        "attempts": 3,
         "first_seen": "2026-12-09T18:48:29.511481",
-        "last_attempt": "2026-12-10T08:11:40.426722",
+        "last_attempt": "2026-12-11T01:55:03.153680",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-10T08:16:40.426722"
+        "next_retry_at": "2026-12-11T02:00:03.153680"
       }
     },
     "i220716085": {
@@ -3191,12 +3120,32 @@
         "source_icu_sync_date": "2026-12-10T07:10:19.205+00:00"
       },
       "streams": {
-        "attempts": 1,
+        "attempts": 2,
         "first_seen": "2026-12-10T08:11:40.426722",
-        "last_attempt": "2026-12-10T08:11:40.426722",
+        "last_attempt": "2026-12-11T01:55:03.153680",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-10T08:16:40.426722"
+        "next_retry_at": "2026-12-11T02:00:03.153680"
+      }
+    },
+    "i220955534": {
+      "date": "2026-12-10",
+      "paired_planned": true,
+      "intervals": {
+        "attempts": 1,
+        "first_seen": "2026-12-11T01:55:03.153680",
+        "last_attempt": "2026-12-11T01:55:03.153680",
+        "status": "ok",
+        "reason": "ok",
+        "source_icu_sync_date": "2026-12-10T18:41:40.108+00:00"
+      },
+      "streams": {
+        "attempts": 1,
+        "first_seen": "2026-12-11T01:55:03.153680",
+        "last_attempt": "2026-12-11T01:55:03.153680",
+        "status": "pending",
+        "reason": "no_data",
+        "next_retry_at": "2026-12-11T02:00:03.153680"
       }
     }
   }
