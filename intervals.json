@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T02:05:04.686323",
+  "generated_at": "2026-12-18T08:03:38.846960",
   "schema_version": 1,
   "version": "3.139",
   "script_hash": "643c6e9c8b36",
@@ -2897,12 +2897,12 @@
         "source_icu_sync_date": "2026-12-15T16:43:53.538+00:00"
       },
       "streams": {
-        "attempts": 9,
+        "attempts": 10,
         "first_seen": "2026-12-15T16:58:53.100222",
-        "last_attempt": "2026-12-18T02:05:04.686323",
+        "last_attempt": "2026-12-18T08:03:38.846960",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-18T02:35:04.686323"
+        "next_retry_at": "2026-12-18T08:33:38.846960"
       },
       "paired_planned": true
     },
@@ -2918,12 +2918,12 @@
         "source_icu_sync_date": "2026-12-16T17:21:03.396+00:00"
       },
       "streams": {
-        "attempts": 7,
+        "attempts": 8,
         "first_seen": "2026-12-16T18:50:38.615038",
-        "last_attempt": "2026-12-18T02:05:04.686323",
+        "last_attempt": "2026-12-18T08:03:38.846960",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-18T02:35:04.686323"
+        "next_retry_at": "2026-12-18T08:33:38.846960"
       }
     },
     "i223943299": {
@@ -2938,12 +2938,12 @@
         "source_icu_sync_date": "2026-12-17T11:56:44.583+00:00"
       },
       "streams": {
-        "attempts": 4,
+        "attempts": 5,
         "first_seen": "2026-12-17T14:13:35.654693",
-        "last_attempt": "2026-12-18T02:05:04.686323",
+        "last_attempt": "2026-12-18T08:03:38.846960",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-18T02:10:04.686323"
+        "next_retry_at": "2026-12-18T08:08:38.846960"
       }
     },
     "i224110417": {
@@ -2957,12 +2957,12 @@
         "source_icu_sync_date": "2026-12-17T17:45:45.881+00:00"
       },
       "streams": {
-        "attempts": 3,
+        "attempts": 4,
         "first_seen": "2026-12-17T19:14:44.913208",
-        "last_attempt": "2026-12-18T02:05:04.686323",
+        "last_attempt": "2026-12-18T08:03:38.846960",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-18T02:10:04.686323"
+        "next_retry_at": "2026-12-18T08:08:38.846960"
       }
     }
   }

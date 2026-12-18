@@ -71,7 +71,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-18T02:05:06.589223",
+    "last_updated": "2026-12-18T08:03:40.293763",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.139"
@@ -117,21 +117,21 @@
     "priority": 2,
     "signals": {
       "hrv": {
-        "status": "unavailable",
-        "value": null,
-        "baseline_7d": 63.0,
-        "delta_pct": null
+        "status": "amber",
+        "value": 55.0,
+        "baseline_7d": 61.9,
+        "delta_pct": -11.1
       },
       "rhr": {
-        "status": "amber",
-        "value": 43,
-        "baseline_7d": 39.7,
-        "delta_bpm": 3.3
+        "status": "green",
+        "value": 41,
+        "baseline_7d": 39.4,
+        "delta_bpm": 1.6
       },
       "sleep": {
-        "status": "unavailable",
-        "hours": null,
-        "quality": null
+        "status": "green",
+        "hours": 8.32,
+        "quality": 2
       },
       "acwr": {
         "status": "green",
@@ -141,9 +141,9 @@
         "current_day_load_included": false
       },
       "ri": {
-        "status": "unavailable",
-        "value": null,
-        "value_yesterday": 0.86
+        "status": "green",
+        "value": 0.85,
+        "value_yesterday": 0.87
       },
       "tsb": {
         "status": "green",
@@ -151,10 +151,10 @@
       }
     },
     "signal_summary": {
-      "green": 2,
+      "green": 5,
       "amber": 1,
       "red": 0,
-      "unavailable": 3
+      "unavailable": 0
     },
     "phase_context": {
       "phase": "Taper",
@@ -165,7 +165,7 @@
     "race_week_defers": true,
     "modification": {
       "triggers": [
-        "rhr"
+        "hrv"
       ],
       "suggested_adjustments": {
         "intensity": "reduce",
@@ -173,7 +173,7 @@
         "cap_zone": null
       }
     },
-    "reason": "P2 signal count. 1 amber (rhr) >= threshold 1.",
+    "reason": "P2 signal count. 1 amber (hrv) >= threshold 1.",
     "alarm_refs": []
   },
   "health_context": {
@@ -284,12 +284,12 @@
           "unit": "kg"
         }
       },
-      "resting_hr": 43,
-      "hrv": null,
-      "sleep_quality": null,
-      "sleep_hours": null,
-      "sleep_formatted": null,
-      "sleep_score": null,
+      "resting_hr": 41,
+      "hrv": 55.0,
+      "sleep_quality": 2,
+      "sleep_hours": 8.32,
+      "sleep_formatted": "8h19m",
+      "sleep_score": 87.0,
       "fatigue": null,
       "soreness": null,
       "stress": null,
@@ -306,7 +306,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": null,
+      "steps": 138,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -318,14 +318,14 @@
     }
   },
   "derived_metrics": {
-    "recovery_index": null,
-    "recovery_index_yesterday": 0.86,
-    "hrv_baseline_7d": 63.0,
-    "rhr_baseline_7d": 39.7,
-    "hrv_baseline_28d": 60.0,
-    "rhr_baseline_28d": 40.0,
-    "latest_hrv": null,
-    "latest_rhr": 43,
+    "recovery_index": 0.85,
+    "recovery_index_yesterday": 0.87,
+    "hrv_baseline_7d": 61.9,
+    "rhr_baseline_7d": 39.4,
+    "hrv_baseline_28d": 59.9,
+    "rhr_baseline_28d": 39.9,
+    "latest_hrv": 55.0,
+    "latest_rhr": 41,
     "acwr": 1.03,
     "acwr_interpretation": "optimal",
     "acwr_scope": "live_retrospective",
@@ -348,7 +348,7 @@
     "multi_sport_detected": true,
     "strain": 598.0,
     "stress_tolerance": 4.9,
-    "load_recovery_ratio": null,
+    "load_recovery_ratio": 5.8,
     "tss_7d_total": 490.0,
     "tss_28d_total": 1909.0,
     "zone_distribution_7d": {
@@ -652,9 +652,9 @@
     },
     "phase_detection": {
       "phase": "Taper",
-      "confidence": "high",
+      "confidence": "medium",
       "reason_codes": [
-        "RACE_IMMINENT_VOLUME_REDUCING"
+        "RACE_IMMINENT"
       ],
       "basis": {
         "stream_1": {
@@ -664,14 +664,14 @@
           "weeks_available": 4
         },
         "stream_2": {
-          "planned_tss_delta": 0.33,
+          "planned_tss_delta": 1.18,
           "hard_sessions_planned": 2,
           "current_week_hard_days_completed": 1,
           "current_week_hard_days_total": 3,
           "race_proximity": 2,
-          "next_week_load": null,
+          "next_week_load": 1.44,
           "plan_coverage_current_week": 0.3,
-          "plan_coverage_next_week": 0.0
+          "plan_coverage_next_week": 1.1
         },
         "data_quality": "good",
         "stream_agreement": null
@@ -683,7 +683,7 @@
     },
     "phase_detected": "Taper",
     "phase_triggers": [
-      "RACE_IMMINENT_VOLUME_REDUCING"
+      "RACE_IMMINENT"
     ],
     "seasonal_context": "Off-season / Transition",
     "benchmark_indoor": {
@@ -706,9 +706,9 @@
     "p_max": 963,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-18T02:05:06.588271",
+    "calculation_timestamp": "2026-12-18T08:03:40.292423",
     "data_quality": {
-      "hrv_data_points": 6,
+      "hrv_data_points": 7,
       "rhr_data_points": 7,
       "activities_7d": 8,
       "activities_28d": 36,
@@ -3765,13 +3765,13 @@
       "display": {
         "weight": null
       },
-      "resting_hr": 43,
-      "hrv_rmssd": null,
+      "resting_hr": 41,
+      "hrv_rmssd": 55.0,
       "hrv_sdnn": null,
-      "sleep_hours": null,
-      "sleep_formatted": null,
-      "sleep_quality": null,
-      "sleep_score": null,
+      "sleep_hours": 8.32,
+      "sleep_formatted": "8h19m",
+      "sleep_quality": 2,
+      "sleep_score": 87.0,
       "mental_energy": null,
       "avg_sleeping_hr": null,
       "vo2max": null,
@@ -3791,7 +3791,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": null,
+      "steps": 138,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -3835,29 +3835,626 @@
       "name": "GMP zwift",
       "type": "RACE_B",
       "sport_type": "Ride",
-      "planned_tss": null,
+      "planned_tss": 170,
       "duration_hours": 0.0,
       "duration_formatted": "0s",
       "workout_summary": null,
       "has_terrain": false,
       "description": "G\u00f3rskie Mistrzostwa Polski na Zwift (cel B). Trasa i czas: DO UZUPE\u0141NIENIA (>2 h, g\u00f3ry).\nDECYZJA RANO (b\u00f3l gard\u0142a od 14 XII): start tylko bez gor\u0105czki i z RHR bliskim normy (\u226441).\nPRZED: bikarbonat 90\u2032 przed, kofeina 200 mg 60\u2032 przed. Rozgrzewka min. 25\u2032 z 2\u20133 akcentami (nie jak 5 XII).\nPACING: SUFIT HR 170 przez pierwsze 20\u2032 \u2014 bez wyj\u0105tk\u00f3w, nawet kosztem grupy. Po odpadni\u0119ciu: cel zast\u0119pczy \u2014 w\u0142asne tempo, VE <160, moc na ostatnim podje\u017adzie jako % pierwszego.\nPALIWO: flask 220 g CHO; przy >2 h dok\u0142adka do ok. 110 g/h ca\u0142o\u015bci \u2014 do ustalenia po poznaniu trasy. Jedzenie na zjazdach / p\u0142askim, nie na podjazdach."
+    },
+    {
+      "id": 170402527,
+      "date": "2026-12-21",
+      "name": "Z1 1:00 (dzie\u0144 po GMP)",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 28,
+      "duration_hours": 1.0,
+      "duration_formatted": "1h",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description": "Regeneracja po GMP. Z1 155\u2013170 W, swobodnie.\n\nMain Set 1x\n- 60m 155-170w intensity=recovery"
+    },
+    {
+      "id": 170402528,
+      "date": "2026-12-22",
+      "name": "Z2 2:30",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 113,
+      "duration_hours": 2.5,
+      "duration_formatted": "2h30m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description": "Blok progowy (Bakken), tydz. 1. G\u00f3rna Z2 205\u2013215 W, granica VE <87 (VT1).\n\nWarmup\n- 5m ramp 105-210w intensity=warmup\n\nMain Set 1x\n- 140m 205-215w intensity=interval\n\nCooldown\n- 5m ramp 210-105w intensity=cooldown"
+    },
+    {
+      "id": 170402532,
+      "date": "2026-12-23",
+      "name": "Rampa Tymewear + Z2",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 128,
+      "duration_hours": 2.33,
+      "duration_formatted": "2h20m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description": "Test rampy Tymewear (Vital Pro), 20 W/min do odmowy, z kofein\u0105 jak zawsze. Moc startowa wg aplikacji \u2014 rampa w krokach jest orientacyjna. Po te\u015bcie 5\u2032 lu\u017ano, potem Z2 205\u2013215 W (VE <87). Wynik \u2192 nowe VT1/VT2/VO2max i korekta mocy Bakkena.\n\nWarmup\n- 5m ramp 90-180w intensity=warmup\n- 10m 180w intensity=warmup\n\nMain Set 1x\n- 15m ramp 150-450w intensity=interval\n\nMain Set 1x\n- 5m 150w intensity=recovery\n\nMain Set 1x\n- 100m 205-215w intensity=interval\n\nCooldown\n- 5m ramp 210-105w intensity=cooldown"
+    },
+    {
+      "id": 170402537,
+      "date": "2026-12-24",
+      "name": "Bieg 25\u2032",
+      "type": "WORKOUT",
+      "sport_type": "Run",
+      "planned_tss": 16,
+      "duration_hours": 0.42,
+      "duration_formatted": "25m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "start_time": "10:00",
+      "description": "Spokojnie 25\u2032. Kostka L: przy b\u00f3lu >3/10 przerwij.\n\nMain Set 1x\n- 25m Z1 HR intensity=warmup"
+    },
+    {
+      "id": 170402541,
+      "date": "2026-12-24",
+      "name": "Si\u0142ownia",
+      "type": "WORKOUT",
+      "sport_type": "WeightTraining",
+      "planned_tss": null,
+      "duration_hours": 1.0,
+      "duration_formatted": "1h",
+      "workout_summary": null,
+      "has_terrain": false,
+      "start_time": "10:45",
+      "description": "Ci\u0119\u017cko, ma\u0142o powt\u00f3rze\u0144, RPE 7\u20138, bez upadku."
+    },
+    {
+      "id": 170402547,
+      "date": "2026-12-24",
+      "name": "Z2 heat 1:15",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 35,
+      "duration_hours": 1.25,
+      "duration_formatted": "1h15m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "start_time": "12:00",
+      "description": "Heat training (kombinezon + kurtka grzana, bez wentylatora). Moc wg VE <87 \u2014 w cieple zwykle 150\u2013190 W. Nawodnienie z sodem.\n\nWarmup\n- 5m ramp 75-150w intensity=warmup\n\nMain Set 1x\n- 65m 150-190w intensity=interval\n\nCooldown\n- 5m ramp 150-75w intensity=cooldown"
+    },
+    {
+      "id": 170402552,
+      "date": "2026-12-25",
+      "name": "Bakken A: 4\u00d710\u2032",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 135,
+      "duration_hours": 2.5,
+      "duration_formatted": "2h30m",
+      "workout_summary": "5m [target not shown] | [repeat not summarized] | 4\u00d7(10m [target not shown] + 4m [target not shown]) | [repeat not summarized] | 5m [target not shown]",
+      "has_terrain": false,
+      "description": "Bakken: bloki przy 265\u2013275 W \u2014 moc robocza, do korekty po rampie 23 XII. RZ\u0104DZI VE: cel 95\u2013105, nigdy >107 (VT2). VE >105 \u2192 moc \u22125\u201310 W. Przerwy 4\u2032 Z1\u2013Z2, siedz\u0105c, bez szarpania. Reszta g\u00f3rna Z2 205\u2013215 W.\n\nWarmup\n- 5m ramp 135-270w intensity=warmup\n\nMain Set 1x\n- 20m 205-215w intensity=interval\n\nMain Set 4x\n- 10m 265-275w intensity=interval\n- 4m 180w intensity=recovery\n\nMain Set 1x\n- 64m 205-215w intensity=interval\n\nCooldown\n- 5m ramp 210-105w intensity=cooldown"
+    },
+    {
+      "id": 170402553,
+      "date": "2026-12-26",
+      "name": "D\u0142uga Z2 3:30 + 6\u00d720\u2033",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 168,
+      "duration_hours": 3.5,
+      "duration_formatted": "3h30m",
+      "workout_summary": "5m [target not shown] | [repeat not summarized] | 6\u00d7(20s [target not shown] + 4m40s [target not shown]) | [repeat not summarized] | 5m [target not shown]",
+      "has_terrain": false
+    },
+    {
+      "id": 170402555,
+      "date": "2026-12-27",
+      "name": "Bieg 25\u2032",
+      "type": "WORKOUT",
+      "sport_type": "Run",
+      "planned_tss": 16,
+      "duration_hours": 0.42,
+      "duration_formatted": "25m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "start_time": "10:00",
+      "description_preview": "Spokojnie 25\u2032. Kostka L: przy b\u00f3lu >3/10 przerwij.\nMain Set 1x\n- 25m Z1 HR intensity=warmup"
+    },
+    {
+      "id": 170402557,
+      "date": "2026-12-27",
+      "name": "Si\u0142ownia",
+      "type": "WORKOUT",
+      "sport_type": "WeightTraining",
+      "planned_tss": null,
+      "duration_hours": 1.0,
+      "duration_formatted": "1h",
+      "workout_summary": null,
+      "has_terrain": false,
+      "start_time": "10:45",
+      "description_preview": "Ci\u0119\u017cko, ma\u0142o powt\u00f3rze\u0144, RPE 7\u20138, bez upadku."
+    },
+    {
+      "id": 170402558,
+      "date": "2026-12-27",
+      "name": "Z2 heat 1:15 + Z2 45\u2032",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 70,
+      "duration_hours": 2.0,
+      "duration_formatted": "2h",
+      "workout_summary": null,
+      "has_terrain": false,
+      "start_time": "12:00",
+      "description_preview": "Heat training 1:15 (moc wg VE <87, w cieple zwykle 150\u2013190 W), potem bez kombinezonu 45\u2032 Z2 195\u2013210 W. Nawodnienie z sodem.\nWarmup\n- 5m ramp 75-150w intensity=warmup"
+    },
+    {
+      "id": 170402695,
+      "date": "2026-12-28",
+      "name": "Wolne",
+      "type": "NOTE",
+      "sport_type": null,
+      "planned_tss": null,
+      "duration_hours": 0.0,
+      "duration_formatted": "0s",
+      "workout_summary": "5m [target not shown] | [repeat not summarized] | 6\u00d7(20s [target not shown] + 4m40s @180W) | [repeat not summarized] | 5m [target not shown]",
+      "has_terrain": false
+    },
+    {
+      "id": 170402696,
+      "date": "2026-12-29",
+      "name": "Bakken A: 5\u00d710\u2032 (3:30)",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 186,
+      "duration_hours": 3.5,
+      "duration_formatted": "3h30m",
+      "workout_summary": "5m [target not shown] | [repeat not summarized] | 5\u00d7(10m [target not shown] + 4m [target not shown]) | [repeat not summarized] | 5m [target not shown]",
+      "has_terrain": false
+    },
+    {
+      "id": 170402697,
+      "date": "2026-12-30",
+      "name": "Bieg 25\u2032",
+      "type": "WORKOUT",
+      "sport_type": "Run",
+      "planned_tss": 16,
+      "duration_hours": 0.42,
+      "duration_formatted": "25m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "start_time": "16:00",
+      "description_preview": "Spokojnie 25\u2032. Kostka L: przy b\u00f3lu >3/10 przerwij.\nMain Set 1x\n- 25m Z1 HR intensity=warmup"
+    },
+    {
+      "id": 170402698,
+      "date": "2026-12-30",
+      "name": "Si\u0142ownia",
+      "type": "WORKOUT",
+      "sport_type": "WeightTraining",
+      "planned_tss": null,
+      "duration_hours": 1.0,
+      "duration_formatted": "1h",
+      "workout_summary": null,
+      "has_terrain": false,
+      "start_time": "16:45",
+      "description_preview": "Ci\u0119\u017cko, ma\u0142o powt\u00f3rze\u0144, RPE 7\u20138, bez upadku."
+    },
+    {
+      "id": 170402700,
+      "date": "2026-12-30",
+      "name": "Z2 heat 1:30",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 43,
+      "duration_hours": 1.5,
+      "duration_formatted": "1h30m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "start_time": "18:00",
+      "description_preview": "Heat training. Moc wg VE <87 \u2014 w cieple zwykle 150\u2013190 W. Nawodnienie z sodem.\nWarmup\n- 5m ramp 75-150w intensity=warmup"
+    },
+    {
+      "id": 170402701,
+      "date": "2026-12-31",
+      "name": "Bakken B: 4\u00d712\u2032 (2 na 55\u201360 rpm), 3:30",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 186,
+      "duration_hours": 3.5,
+      "duration_formatted": "3h30m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description_preview": "Bakken: bloki przy 265\u2013275 W \u2014 moc robocza, do korekty po rampie 23 XII; bloki 2 i 4 na 55\u201360 rpm. RZ\u0104DZI VE: cel 95\u2013105, nigdy >107 (VT2). VE >105 \u2192 moc \u22125\u201310 W. Przerwy 4\u2032, siedz\u0105c. Reszta g\u00f3rna Z2 205\u2013215 W.\nWarmup\n- 5m ramp 135-270w intensity=warmup"
+    },
+    {
+      "id": 170402702,
+      "date": "2027-01-01",
+      "name": "Z2 + opener (pag\u00f3rki)",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 94,
+      "duration_hours": 2.0,
+      "duration_formatted": "2h",
+      "workout_summary": "5m [target not shown] | [repeat not summarized] | 3\u00d7(1m [target not shown] + 3m [target not shown]) | 2\u00d7(15s [target not shown] + 2m [target not shown]) | [repeat not summarized] | 5m [target not shown]",
+      "has_terrain": false
+    },
+    {
+      "id": 170402704,
+      "date": "2027-01-02",
+      "name": "PP Zwift zima #1 (pag\u00f3rki 40\u201350 km)",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 145,
+      "duration_hours": 1.5,
+      "duration_formatted": "1h30m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description_preview": "Puchar Polski Zwift, cykl zimowy, wy\u015bcig 1. Trasa pag\u00f3rkowata 40\u201350 km \u2014 czas szacunkowy [d]: 1:10\u20131:30. Bikarbonat i kofeina wg standardu. Sufit HR 170 przez pierwsze 20\u2032. Rozgrzewka min. 25\u2032 z 2\u20133 akcentami."
+    },
+    {
+      "id": 170402705,
+      "date": "2027-01-03",
+      "name": "Bieg 25\u2032",
+      "type": "WORKOUT",
+      "sport_type": "Run",
+      "planned_tss": 16,
+      "duration_hours": 0.42,
+      "duration_formatted": "25m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "start_time": "10:00",
+      "description_preview": "Spokojnie 25\u2032. Kostka L: przy b\u00f3lu >3/10 przerwij.\nMain Set 1x\n- 25m Z1 HR intensity=warmup"
+    },
+    {
+      "id": 170402706,
+      "date": "2027-01-03",
+      "name": "Si\u0142ownia",
+      "type": "WORKOUT",
+      "sport_type": "WeightTraining",
+      "planned_tss": null,
+      "duration_hours": 1.0,
+      "duration_formatted": "1h",
+      "workout_summary": null,
+      "has_terrain": false,
+      "start_time": "10:45",
+      "description_preview": "Ci\u0119\u017cko, ma\u0142o powt\u00f3rze\u0144, RPE 7\u20138, bez upadku. Dzie\u0144 po wy\u015bcigu."
+    },
+    {
+      "id": 170402708,
+      "date": "2027-01-03",
+      "name": "Z2 heat 1:30 + Z2 45\u2032",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 78,
+      "duration_hours": 2.25,
+      "duration_formatted": "2h15m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "start_time": "12:00",
+      "description_preview": "Heat training 1:30 (moc wg VE <87, w cieple zwykle 150\u2013190 W), potem bez kombinezonu 45\u2032 Z2 195\u2013210 W. Nawodnienie z sodem.\nWarmup\n- 5m ramp 75-150w intensity=warmup"
+    },
+    {
+      "id": 170402870,
+      "date": "2027-01-04",
+      "name": "Wolne",
+      "type": "NOTE",
+      "sport_type": null,
+      "planned_tss": null,
+      "duration_hours": 0.0,
+      "duration_formatted": "0s",
+      "workout_summary": "5m [target not shown] | [repeat not summarized] | 6\u00d7(20s [target not shown] + 4m40s @180W) | [repeat not summarized] | 5m [target not shown]",
+      "has_terrain": false
+    },
+    {
+      "id": 170402875,
+      "date": "2027-01-05",
+      "name": "Bakken A: 5\u00d712\u2032 (3:30)",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 193,
+      "duration_hours": 3.5,
+      "duration_formatted": "3h30m",
+      "workout_summary": "5m [target not shown] | [repeat not summarized] | 5\u00d7(12m [target not shown] + 4m [target not shown]) | [repeat not summarized] | 5m [target not shown]",
+      "has_terrain": false
+    },
+    {
+      "id": 170402878,
+      "date": "2027-01-06",
+      "name": "Bieg 25\u2032",
+      "type": "WORKOUT",
+      "sport_type": "Run",
+      "planned_tss": 16,
+      "duration_hours": 0.42,
+      "duration_formatted": "25m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "start_time": "16:00",
+      "description_preview": "Spokojnie 25\u2032. Kostka L: przy b\u00f3lu >3/10 przerwij.\nMain Set 1x\n- 25m Z1 HR intensity=warmup"
+    },
+    {
+      "id": 170402884,
+      "date": "2027-01-06",
+      "name": "Si\u0142ownia",
+      "type": "WORKOUT",
+      "sport_type": "WeightTraining",
+      "planned_tss": null,
+      "duration_hours": 1.0,
+      "duration_formatted": "1h",
+      "workout_summary": null,
+      "has_terrain": false,
+      "start_time": "16:45",
+      "description_preview": "Ci\u0119\u017cko, ma\u0142o powt\u00f3rze\u0144, RPE 7\u20138, bez upadku."
+    },
+    {
+      "id": 170402889,
+      "date": "2027-01-06",
+      "name": "Z2 heat 1:30",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 43,
+      "duration_hours": 1.5,
+      "duration_formatted": "1h30m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "start_time": "18:00",
+      "description_preview": "Heat training. Moc wg VE <87 \u2014 w cieple zwykle 150\u2013190 W. Nawodnienie z sodem.\nWarmup\n- 5m ramp 75-150w intensity=warmup"
+    },
+    {
+      "id": 170402893,
+      "date": "2027-01-07",
+      "name": "Bakken B: 4\u00d715\u2032 (2 na 55\u201360 rpm), 3:30",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 193,
+      "duration_hours": 3.5,
+      "duration_formatted": "3h30m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description_preview": "Bakken: bloki przy 265\u2013275 W \u2014 moc robocza, korekta po rampie 23 XII; bloki 2 i 4 na 55\u201360 rpm. RZ\u0104DZI VE: cel 95\u2013105, nigdy >107 (VT2). VE >105 \u2192 moc \u22125\u201310 W. Przerwy 4\u2032, siedz\u0105c. Reszta g\u00f3rna Z2 205\u2013215 W.\nWarmup\n- 5m ramp 135-270w intensity=warmup"
+    },
+    {
+      "id": 170402896,
+      "date": "2027-01-08",
+      "name": "Z2 + opener (pag\u00f3rki)",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 94,
+      "duration_hours": 2.0,
+      "duration_formatted": "2h",
+      "workout_summary": "5m [target not shown] | [repeat not summarized] | 3\u00d7(1m [target not shown] + 3m [target not shown]) | 2\u00d7(15s [target not shown] + 2m [target not shown]) | [repeat not summarized] | 5m [target not shown]",
+      "has_terrain": false
+    },
+    {
+      "id": 170402898,
+      "date": "2027-01-09",
+      "name": "PP Zwift zima #2 (pag\u00f3rki 40\u201350 km)",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 145,
+      "duration_hours": 1.5,
+      "duration_formatted": "1h30m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description_preview": "Puchar Polski Zwift, cykl zimowy, wy\u015bcig 2. Trasa pag\u00f3rkowata 40\u201350 km \u2014 czas szacunkowy [d]: 1:10\u20131:30. Bikarbonat i kofeina wg standardu. Sufit HR 170 przez pierwsze 20\u2032. Rozgrzewka min. 25\u2032 z 2\u20133 akcentami."
+    },
+    {
+      "id": 170402901,
+      "date": "2027-01-10",
+      "name": "Bieg 25\u2032",
+      "type": "WORKOUT",
+      "sport_type": "Run",
+      "planned_tss": 16,
+      "duration_hours": 0.42,
+      "duration_formatted": "25m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "start_time": "10:00",
+      "description_preview": "Spokojnie 25\u2032. Kostka L: przy b\u00f3lu >3/10 przerwij.\nMain Set 1x\n- 25m Z1 HR intensity=warmup"
+    },
+    {
+      "id": 170402906,
+      "date": "2027-01-10",
+      "name": "Si\u0142ownia",
+      "type": "WORKOUT",
+      "sport_type": "WeightTraining",
+      "planned_tss": null,
+      "duration_hours": 1.0,
+      "duration_formatted": "1h",
+      "workout_summary": null,
+      "has_terrain": false,
+      "start_time": "10:45",
+      "description_preview": "Ci\u0119\u017cko, ma\u0142o powt\u00f3rze\u0144, RPE 7\u20138, bez upadku. Dzie\u0144 po wy\u015bcigu."
+    },
+    {
+      "id": 170402911,
+      "date": "2027-01-10",
+      "name": "Z2 heat 1:30 + Z2 45\u2032",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 78,
+      "duration_hours": 2.25,
+      "duration_formatted": "2h15m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "start_time": "12:00",
+      "description_preview": "Heat training 1:30 (moc wg VE <87, w cieple zwykle 150\u2013190 W), potem bez kombinezonu 45\u2032 Z2 195\u2013210 W. Nawodnienie z sodem.\nWarmup\n- 5m ramp 75-150w intensity=warmup"
+    },
+    {
+      "id": 170403060,
+      "date": "2027-01-11",
+      "name": "Wolne",
+      "type": "NOTE",
+      "sport_type": null,
+      "planned_tss": null,
+      "duration_hours": 0.0,
+      "duration_formatted": "0s",
+      "workout_summary": "5m [target not shown] | [repeat not summarized] | 6\u00d7(20s [target not shown] + 4m40s @180W) | [repeat not summarized] | 5m [target not shown]",
+      "has_terrain": false
+    },
+    {
+      "id": 170403062,
+      "date": "2027-01-12",
+      "name": "Bakken A: 4\u00d715\u2032 (3:30)",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 193,
+      "duration_hours": 3.5,
+      "duration_formatted": "3h30m",
+      "workout_summary": "5m [target not shown] | [repeat not summarized] | 4\u00d7(15m [target not shown] + 4m [target not shown]) | [repeat not summarized] | 5m [target not shown]",
+      "has_terrain": false
+    },
+    {
+      "id": 170403064,
+      "date": "2027-01-13",
+      "name": "Bieg 25\u2032",
+      "type": "WORKOUT",
+      "sport_type": "Run",
+      "planned_tss": 16,
+      "duration_hours": 0.42,
+      "duration_formatted": "25m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "start_time": "16:00",
+      "description_preview": "Spokojnie 25\u2032. Kostka L: przy b\u00f3lu >3/10 przerwij.\nMain Set 1x\n- 25m Z1 HR intensity=warmup"
+    },
+    {
+      "id": 170403065,
+      "date": "2027-01-13",
+      "name": "Si\u0142ownia (ostatnia przed obozem)",
+      "type": "WORKOUT",
+      "sport_type": "WeightTraining",
+      "planned_tss": null,
+      "duration_hours": 1.0,
+      "duration_formatted": "1h",
+      "workout_summary": null,
+      "has_terrain": false,
+      "start_time": "16:45",
+      "description_preview": "Ci\u0119\u017cko, ma\u0142o powt\u00f3rze\u0144, RPE 6\u20137 (3 dni przed czas\u00f3wk\u0105, 5 dni przed obozem), bez upadku."
+    },
+    {
+      "id": 170403066,
+      "date": "2027-01-13",
+      "name": "Z2 heat 1:15 (ostatni przed obozem)",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 35,
+      "duration_hours": 1.25,
+      "duration_formatted": "1h15m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "start_time": "18:00",
+      "description_preview": "Ostatni heat przed Calpe. Moc wg VE <87 \u2014 w cieple zwykle 150\u2013190 W. Nawodnienie z sodem.\nWarmup\n- 5m ramp 75-150w intensity=warmup"
+    },
+    {
+      "id": 170403067,
+      "date": "2027-01-14",
+      "name": "Bakken B: 3\u00d712\u2032 (1 na 55\u201360 rpm)",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 110,
+      "duration_hours": 2.0,
+      "duration_formatted": "2h",
+      "workout_summary": "5m [target not shown] | [repeat not summarized] | 3\u00d7(12m [target not shown] + 4m [target not shown]) | [repeat not summarized] | 5m [target not shown]",
+      "has_terrain": false
+    },
+    {
+      "id": 170403068,
+      "date": "2027-01-15",
+      "name": "Opener przed czas\u00f3wk\u0105 (D-1)",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 52,
+      "duration_hours": 1.0,
+      "duration_formatted": "1h",
+      "workout_summary": "5m [target not shown] | [repeat not summarized] | 2\u00d7(4m [target not shown] + 3m [target not shown]) | 2\u00d7(15s [target not shown] + 2m [target not shown]) | [repeat not summarized] | 5m [target not shown]",
+      "has_terrain": false
+    },
+    {
+      "id": 170403070,
+      "date": "2027-01-16",
+      "name": "PP Zwift zima #3: czas\u00f3wka 24 km",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 90,
+      "duration_hours": 1.0,
+      "duration_formatted": "1h",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description_preview": "Puchar Polski Zwift, cykl zimowy: jazda indywidualna na czas 24 km \u2014 czas szacunkowy [d]: 35\u201340\u2032. Bikarbonat i kofeina wg standardu. Rozgrzewka min. 25\u2032 z akcentami progowymi. Pacing: pierwsze 5\u2032 nie powy\u017cej ok. 320 W, potem r\u00f3wno; ITT 28 XI: 59\u2032 przy 310 W."
+    },
+    {
+      "id": 170403082,
+      "date": "2027-01-17",
+      "name": "Przed Calpe: FTP na szos\u0119",
+      "type": "NOTE",
+      "sport_type": null,
+      "planned_tss": null,
+      "duration_hours": 0.0,
+      "duration_formatted": "0s",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description_preview": "Przed obozem ustawi\u0107 w intervals.icu osobne FTP na jazd\u0119 na zewn\u0105trz (indoor zostaje). R\u00f3\u017cnica trena\u017cer\u2013szosa u Mirka 6\u201310% [a]. Warto\u015b\u0107 do ustalenia po rampie 23 XII."
+    },
+    {
+      "id": 170403074,
+      "date": "2027-01-17",
+      "name": "Bieg 25\u2032",
+      "type": "WORKOUT",
+      "sport_type": "Run",
+      "planned_tss": 16,
+      "duration_hours": 0.42,
+      "duration_formatted": "25m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "start_time": "10:00",
+      "description_preview": "Spokojnie 25\u2032. Kostka L: przy b\u00f3lu >3/10 przerwij.\nMain Set 1x\n- 25m Z1 HR intensity=warmup"
+    },
+    {
+      "id": 170403079,
+      "date": "2027-01-17",
+      "name": "Z2 2:00 (bez si\u0142owni, przed wyjazdem)",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 83,
+      "duration_hours": 2.0,
+      "duration_formatted": "2h",
+      "workout_summary": null,
+      "has_terrain": false,
+      "start_time": "11:00",
+      "description_preview": "Dzie\u0144 przed wyjazdem do Calpe: bez si\u0142owni i heat. Z2 195\u2013210 W, VE <87.\nWarmup\n- 5m ramp 100-200w intensity=warmup"
+    },
+    {
+      "id": 170399293,
+      "date": "2027-01-18",
+      "name": "Calpe wyjazd",
+      "type": "HOLIDAY",
+      "sport_type": null,
+      "planned_tss": null,
+      "duration_hours": 0.0,
+      "duration_formatted": "0s",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description_preview": null
     }
   ],
   "workout_summary_stats": {
-    "attempted": 2,
-    "success": 1,
-    "patternA": 1,
+    "attempted": 35,
+    "success": 13,
+    "patternA": 13,
     "patternB": 0,
-    "bail_no_workout_doc": 1,
-    "bail_no_match": 1
+    "bail_no_workout_doc": 11,
+    "bail_no_match": 22
   },
   "weekly_summary": {
     "total_training_hours": 9.2,
     "total_training_formatted": "9h12m",
     "total_tss": 490,
     "activities_count": 8,
-    "avg_hrv": 63.0,
-    "avg_resting_hr": 39.7
+    "avg_hrv": 61.9,
+    "avg_resting_hr": 39.4
   },
   "race_calendar": {
     "next_race": {
