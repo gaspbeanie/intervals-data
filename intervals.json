@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T18:44:43.736159",
+  "generated_at": "2026-12-19T21:59:45.982403",
   "schema_version": 1,
   "version": "3.139",
   "script_hash": "643c6e9c8b36",
@@ -2988,12 +2988,12 @@
         "source_icu_sync_date": "2026-12-17T11:56:44.583+00:00"
       },
       "streams": {
-        "attempts": 12,
+        "attempts": 13,
         "first_seen": "2026-12-17T14:13:35.654693",
-        "last_attempt": "2026-12-19T18:44:43.736159",
+        "last_attempt": "2026-12-19T21:59:45.982403",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-19T19:14:43.736159"
+        "next_retry_at": "2026-12-20T03:59:45.982403"
       }
     },
     "i224110417": {
@@ -3007,12 +3007,12 @@
         "source_icu_sync_date": "2026-12-17T17:45:45.881+00:00"
       },
       "streams": {
-        "attempts": 11,
+        "attempts": 12,
         "first_seen": "2026-12-17T19:14:44.913208",
-        "last_attempt": "2026-12-19T18:44:43.736159",
+        "last_attempt": "2026-12-19T21:59:45.982403",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-19T19:14:43.736159"
+        "next_retry_at": "2026-12-19T22:29:45.982403"
       }
     },
     "i224925127": {
@@ -3027,12 +3027,12 @@
         "source_icu_sync_date": "2026-12-19T15:07:44.517+00:00"
       },
       "streams": {
-        "attempts": 1,
+        "attempts": 2,
         "first_seen": "2026-12-19T18:44:43.736159",
-        "last_attempt": "2026-12-19T18:44:43.736159",
+        "last_attempt": "2026-12-19T21:59:45.982403",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-19T18:49:43.736159"
+        "next_retry_at": "2026-12-19T22:04:45.982403"
       }
     }
   }

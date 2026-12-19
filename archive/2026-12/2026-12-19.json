@@ -71,7 +71,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-19T18:44:44.922620",
+    "last_updated": "2026-12-19T21:59:46.932309",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.139"
@@ -229,17 +229,17 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 68.12,
+      "ctl": 68.11,
       "atl": 61.78,
-      "tsb": 6.34,
+      "tsb": 6.33,
       "ramp_rate": -2.46,
       "fitness_source": "From Intervals.icu API (reflects completed workouts)"
     },
     "thresholds": {
-      "eftp": 313.0,
-      "w_prime": 27598,
+      "eftp": 313.3,
+      "w_prime": 27625,
       "w_prime_kj": 27.6,
-      "p_max": 962,
+      "p_max": 963,
       "vo2max": 59.0,
       "sports": {
         "cycling": {
@@ -306,7 +306,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 5912,
+      "steps": 6117,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -623,7 +623,7 @@
           },
           "coverage_ratio": 1.0,
           "ftp_used": 310,
-          "w_prime_used": 27598,
+          "w_prime_used": 27625,
           "ftp_staleness_days": 21,
           "model_trust_note": "CP/W' model (P=CP+W'/t) is primary for durations \u226420min where W' contribution is meaningful. Coggan duration factors (Allen & Coggan, 3rd ed.) are the established reference for \u226560min. 30min is the crossover zone where both apply. model_divergence_pct = (actual - CP_model) / CP_model \u00d7 100. Positive divergence at short durations may indicate strong anaerobic capacity or stale W' value. Indoor MMP is typically 3-5% lower than outdoor (cooling, motivation) \u2014 source flag indicates which environment produced each anchor."
         }
@@ -701,13 +701,13 @@
       "benchmark_percentage": "-4.6%",
       "seasonal_expected": true
     },
-    "eftp": 313.0,
-    "w_prime": 27598,
+    "eftp": 313.3,
+    "w_prime": 27625,
     "w_prime_kj": 27.6,
-    "p_max": 962,
+    "p_max": 963,
     "power_model_source": "wellness.sportInfo",
     "vo2max": 59.0,
-    "calculation_timestamp": "2026-12-19T18:44:44.921703",
+    "calculation_timestamp": "2026-12-19T21:59:46.931384",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
@@ -3792,7 +3792,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 5912,
+      "steps": 6117,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
