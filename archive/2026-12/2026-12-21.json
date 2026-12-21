@@ -71,7 +71,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-21T06:09:55.568408",
+    "last_updated": "2026-12-21T16:03:12.235916",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.139"
@@ -120,7 +120,7 @@
       },
       "sleep": {
         "status": "green",
-        "hours": 7.82,
+        "hours": 9.07,
         "quality": 2
       },
       "acwr": {
@@ -172,7 +172,7 @@
   "history": {
     "available": true,
     "last_generated": "2026-12-18",
-    "age_days": 2,
+    "age_days": 3,
     "total_months": 35,
     "history_confidence": "high"
   },
@@ -202,7 +202,7 @@
       "atl": 70.66,
       "tsb": -0.89,
       "ramp_rate": 0.05,
-      "fitness_source": "Decayed from yesterday (today's planned workouts not yet completed)"
+      "fitness_source": "From Intervals.icu API (reflects completed workouts)"
     },
     "thresholds": {
       "eftp": 313.3,
@@ -256,9 +256,9 @@
       "resting_hr": 39,
       "hrv": 66.0,
       "sleep_quality": 2,
-      "sleep_hours": 7.82,
-      "sleep_formatted": "7h49m",
-      "sleep_score": 80.0,
+      "sleep_hours": 9.07,
+      "sleep_formatted": "9h4m",
+      "sleep_score": 83.0,
       "fatigue": null,
       "soreness": null,
       "stress": null,
@@ -275,7 +275,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 138,
+      "steps": 312,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -599,9 +599,9 @@
       },
       "dfa_a1_profile": null
     },
-    "consistency_index": 0.67,
+    "consistency_index": 0.8,
     "consistency_details": {
-      "planned_days": 6,
+      "planned_days": 5,
       "completed_days": 5,
       "matched_days": 4,
       "planned_dates": [
@@ -609,8 +609,7 @@
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
-        "2026-12-19",
-        "2026-12-21"
+        "2026-12-19"
       ],
       "completed_dates": [
         "2026-12-15",
@@ -632,13 +631,13 @@
           "weeks_available": 4
         },
         "stream_2": {
-          "planned_tss_delta": 1.44,
+          "planned_tss_delta": 1.38,
           "hard_sessions_planned": 2,
           "current_week_hard_days_completed": 0,
           "current_week_hard_days_total": 2,
           "race_proximity": null,
           "next_week_load": 1.56,
-          "plan_coverage_current_week": 1.22,
+          "plan_coverage_current_week": 1.11,
           "plan_coverage_next_week": 1.11
         },
         "data_quality": "good",
@@ -672,13 +671,13 @@
     "p_max": 963,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-21T06:09:55.567231",
+    "calculation_timestamp": "2026-12-21T16:03:12.234964",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
       "activities_7d": 6,
       "activities_28d": 34,
-      "planned_workouts_7d": 7,
+      "planned_workouts_7d": 6,
       "ftp_history_days": {
         "indoor": 45,
         "outdoor": 45
@@ -3568,10 +3567,10 @@
       "resting_hr": 39,
       "hrv_rmssd": 66.0,
       "hrv_sdnn": null,
-      "sleep_hours": 7.82,
-      "sleep_formatted": "7h49m",
+      "sleep_hours": 9.07,
+      "sleep_formatted": "9h4m",
       "sleep_quality": 2,
-      "sleep_score": 80.0,
+      "sleep_score": 83.0,
       "mental_energy": null,
       "avg_sleeping_hr": null,
       "vo2max": null,
@@ -3591,7 +3590,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 138,
+      "steps": 312,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -3604,17 +3603,17 @@
   ],
   "planned_workouts": [
     {
-      "id": 170402527,
+      "id": 171931284,
       "date": "2026-12-21",
-      "name": "Z1 1:00 (dzie\u0144 po GMP)",
-      "type": "WORKOUT",
-      "sport_type": "Ride",
-      "planned_tss": 28,
-      "duration_hours": 1.0,
-      "duration_formatted": "1h",
+      "name": "Wolne",
+      "type": "NOTE",
+      "sport_type": null,
+      "planned_tss": null,
+      "duration_hours": 0.0,
+      "duration_formatted": "0s",
       "workout_summary": null,
       "has_terrain": false,
-      "description": "Regeneracja po GMP. Z1 155\u2013170 W, swobodnie.\n\nMain Set 1x\n- 60m 155-170w intensity=recovery"
+      "description": ""
     },
     {
       "id": 170402528,
@@ -4204,12 +4203,12 @@
     }
   ],
   "workout_summary_stats": {
-    "attempted": 33,
+    "attempted": 32,
     "success": 12,
     "patternA": 12,
     "patternB": 0,
     "bail_no_workout_doc": 10,
-    "bail_no_match": 21
+    "bail_no_match": 20
   },
   "weekly_summary": {
     "total_training_hours": 8.72,
