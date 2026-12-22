@@ -71,7 +71,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-22T18:12:25.756730",
+    "last_updated": "2026-12-22T23:29:26.024750",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.139"
@@ -621,7 +621,7 @@
     },
     "phase_detection": {
       "phase": "Build",
-      "confidence": "high",
+      "confidence": "medium",
       "reason_codes": [],
       "basis": {
         "stream_1": {
@@ -631,12 +631,12 @@
           "weeks_available": 4
         },
         "stream_2": {
-          "planned_tss_delta": 1.54,
-          "hard_sessions_planned": 2,
+          "planned_tss_delta": 1.43,
+          "hard_sessions_planned": 1,
           "current_week_hard_days_completed": 0,
-          "current_week_hard_days_total": 2,
+          "current_week_hard_days_total": 1,
           "race_proximity": null,
-          "next_week_load": 1.48,
+          "next_week_load": 1.47,
           "plan_coverage_current_week": 1.11,
           "plan_coverage_next_week": 1.11
         },
@@ -671,7 +671,7 @@
     "p_max": 963,
     "power_model_source": "wellness.sportInfo",
     "vo2max": 59.0,
-    "calculation_timestamp": "2026-12-22T18:12:25.755998",
+    "calculation_timestamp": "2026-12-22T23:29:26.024074",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
@@ -3621,12 +3621,12 @@
       "name": "Bakken A: 4\u00d710\u2032 (2:30)",
       "type": "WORKOUT",
       "sport_type": "Ride",
-      "planned_tss": 135,
+      "planned_tss": 133,
       "duration_hours": 2.5,
       "duration_formatted": "2h30m",
-      "workout_summary": "5m [target not shown] | [repeat not summarized] | 4\u00d7(10m [target not shown] + 4m [target not shown]) | [repeat not summarized] | 5m [target not shown]",
+      "workout_summary": "5m [target not shown] | [repeat not summarized] | 4\u00d7(10m [target not shown] + 6m [target not shown]) | 5m [target not shown]",
       "has_terrain": false,
-      "description": "Tydz. 1 bloku, pierwszy Bakken (rampa Tymewear odwo\u0142ana). Bloki 265\u2013275 W. RZ\u0104DZI ODDECH: VE cel 95\u2013105, nigdy >107; BR \u226434. Kontrola kalibracji: w rozgrzewce przy 200 W VE powinno by\u0107 58\u201371; poza zakresem \u2192 steruj BR, nie VE. VE >105 lub BR >34 \u2192 moc \u22125\u201310 W. Przerwy 4\u2032 Z1\u2013Z2, siedz\u0105c. Reszta g\u00f3rna Z2 205\u2013215 W.\n\nWarmup\n- 5m ramp 135-270w intensity=warmup\n\nMain Set 1x\n- 20m 205-215w intensity=interval\n\nMain Set 4x\n- 10m 265-275w intensity=interval\n- 4m 180w intensity=recovery\n\nMain Set 1x\n- 64m 205-215w intensity=interval\n\nCooldown\n- 5m ramp 210-105w intensity=cooldown"
+      "description": "Tydz. 1, pierwszy Bakken: 40\u2032, interwa\u0142y POD KONIEC sesji (start 1:21, po ok. 1000 kJ). Bloki 265\u2013275 W, przerwy 6\u2032 180 W, siedz\u0105c. Zacznij od 265 W. RZ\u0104DZI ODDECH: VE cel 95\u2013105, nigdy >107; BR \u226434. Kontrola kalibracji w pierwszej godzinie: przy 200 W VE 58\u201371; poza zakresem \u2192 steruj BR. VE >105 lub BR >34 \u2192 moc \u22125\u201310 W. Wcze\u015bniej g\u00f3rna Z2 205\u2013215 W, VE <87. \u017bywienie 90+ g/h od startu.\n\nWarmup\n- 5m ramp 105-210w intensity=warmup\n\nMain Set 1x\n- 76m 205-215w intensity=interval\n\nMain Set 4x\n- 10m 265-275w intensity=interval\n- 6m 180w intensity=recovery\n\nCooldown\n- 5m ramp 180-90w intensity=cooldown"
     },
     {
       "id": 170402537,
@@ -3686,15 +3686,15 @@
     {
       "id": 170402553,
       "date": "2026-12-26",
-      "name": "D\u0142uga Z2 3:30 + 8\u00d730\u2033 640 W",
+      "name": "Bakken B: 4\u00d710\u2032 (2 na 55\u201360 rpm), 3:30",
       "type": "WORKOUT",
       "sport_type": "Ride",
-      "planned_tss": 222,
+      "planned_tss": 179,
       "duration_hours": 3.5,
       "duration_formatted": "3h30m",
-      "workout_summary": "5m [target not shown] | [repeat not summarized] | 8\u00d7(30s [target not shown] + 10m [target not shown]) | [repeat not summarized] | 5m [target not shown]",
+      "workout_summary": null,
       "has_terrain": false,
-      "description": "Brak wy\u015bcigu (PP zima startuje 2 I). G\u00f3rna Z2 205\u2013215 W, VE <87. Po 60\u2032: 8\u00d730\u2033 przy 640 W wplecione w Z2, mi\u0119dzy nimi 10\u2032 Z2. Stop, gdy moc 30\u2033 spada poni\u017cej 95% pierwszego. \u017bywienie 90+ g/h.\n\nWarmup\n- 5m ramp 105-210w intensity=warmup\n\nMain Set 1x\n- 60m 205-215w intensity=interval\n\nMain Set 8x\n- 30s 640w intensity=interval\n- 10m 205-215w intensity=recovery\n\nMain Set 1x\n- 56m 205-215w intensity=interval\n\nCooldown\n- 5m ramp 210-105w intensity=cooldown"
+      "description": "Tydz. 1, drugi Bakken: 40\u2032, interwa\u0142y POD KONIEC sesji (start 2:21, po ok. 1760 kJ), bloki 2 i 4 na 55\u201360 rpm. Bloki 265\u2013275 W, przerwy 6\u2032 180 W, siedz\u0105c. RZ\u0104DZI ODDECH: VE cel 95\u2013105, nigdy >107; BR \u226434. Kontrola kalibracji w pierwszej godzinie: przy 200 W VE 58\u201371; poza zakresem \u2192 steruj BR. VE >105 lub BR >34 \u2192 moc \u22125\u201310 W. Wcze\u015bniej g\u00f3rna Z2 205\u2013215 W, VE <87. \u017bywienie 90+ g/h od startu.\n\nWarmup\n- 5m ramp 105-210w intensity=warmup\n\nMain Set 1x\n- 136m 205-215w intensity=interval\n\nMain Set 2x\n- 10m 265-275w intensity=interval\n- 6m 180w intensity=recovery\n- 10m 265-275w 55-60rpm intensity=interval\n- 6m 180w intensity=recovery\n\nCooldown\n- 5m ramp 180-90w intensity=cooldown"
     },
     {
       "id": 170402555,
@@ -3757,12 +3757,12 @@
       "name": "Bakken A: 5\u00d710\u2032 (3:30)",
       "type": "WORKOUT",
       "sport_type": "Ride",
-      "planned_tss": 186,
+      "planned_tss": 184,
       "duration_hours": 3.5,
       "duration_formatted": "3h30m",
-      "workout_summary": "5m [target not shown] | [repeat not summarized] | 5\u00d7(10m [target not shown] + 4m [target not shown]) | [repeat not summarized] | 5m [target not shown]",
+      "workout_summary": "5m [target not shown] | [repeat not summarized] | 5\u00d7(10m [target not shown] + 6m [target not shown]) | 5m [target not shown]",
       "has_terrain": false,
-      "description": "Tydz. 2: Bakken 50\u2032. Bloki 265\u2013275 W. RZ\u0104DZI ODDECH: VE cel 95\u2013105, nigdy >107; BR \u226434. Kontrola kalibracji: w rozgrzewce przy 200 W VE 58\u201371; poza zakresem \u2192 steruj BR. VE >105 lub BR >34 \u2192 moc \u22125\u201310 W. Przerwy 4\u2032 Z1\u2013Z2, siedz\u0105c. Reszta g\u00f3rna Z2 205\u2013215 W.\n\nWarmup\n- 5m ramp 135-270w intensity=warmup\n\nMain Set 1x\n- 20m 205-215w intensity=interval\n\nMain Set 5x\n- 10m 265-275w intensity=interval\n- 4m 180w intensity=recovery\n\nMain Set 1x\n- 110m 205-215w intensity=interval\n\nCooldown\n- 5m ramp 210-105w intensity=cooldown"
+      "description": "Tydz. 2: Bakken 50\u2032, interwa\u0142y POD KONIEC sesji (start 2:05, po ok. 1560 kJ). Bloki 265\u2013275 W, przerwy 6\u2032 180 W, siedz\u0105c. RZ\u0104DZI ODDECH: VE cel 95\u2013105, nigdy >107; BR \u226434. Kontrola kalibracji w pierwszej godzinie: przy 200 W VE 58\u201371; poza zakresem \u2192 steruj BR. VE >105 lub BR >34 \u2192 moc \u22125\u201310 W. Wcze\u015bniej g\u00f3rna Z2 205\u2013215 W, VE <87. \u017bywienie 90+ g/h od startu.\n\nWarmup\n- 5m ramp 105-210w intensity=warmup\n\nMain Set 1x\n- 120m 205-215w intensity=interval\n\nMain Set 5x\n- 10m 265-275w intensity=interval\n- 6m 180w intensity=recovery\n\nCooldown\n- 5m ramp 180-90w intensity=cooldown"
     },
     {
       "id": 170402697,
@@ -3812,12 +3812,12 @@
       "name": "Bakken B: 4\u00d712\u2032 (2 na 55\u201360 rpm), 3:30",
       "type": "WORKOUT",
       "sport_type": "Ride",
-      "planned_tss": 186,
+      "planned_tss": 184,
       "duration_hours": 3.5,
       "duration_formatted": "3h30m",
       "workout_summary": null,
       "has_terrain": false,
-      "description_preview": "Tydz. 2: Bakken 48\u2032, bloki 2 i 4 na 55\u201360 rpm. Bloki 265\u2013275 W. RZ\u0104DZI ODDECH: VE cel 95\u2013105, nigdy >107; BR \u226434. Kontrola kalibracji: w rozgrzewce przy 200 W VE 58\u201371; poza zakresem \u2192 steruj BR. VE >105 lub BR >34 \u2192 moc \u22125\u201310 W. Przerwy 4\u2032, siedz\u0105c. Reszta g\u00f3rna Z2 205\u2013215 W.\nWarmup\n- 5m ramp 135-270w intensity=warmup"
+      "description_preview": "Tydz. 2: Bakken 48\u2032, interwa\u0142y POD KONIEC sesji (start 2:13, po ok. 1660 kJ), bloki 2 i 4 na 55\u201360 rpm. Bloki 265\u2013275 W, przerwy 6\u2032 180 W, siedz\u0105c. RZ\u0104DZI ODDECH: VE cel 95\u2013105, nigdy >107; BR \u226434. Kontrola kalibracji w pierwszej godzinie: przy 200 W VE 58\u201371; poza zakresem \u2192 steruj BR. VE >105 lub BR >34 \u2192 moc \u22125\u201310 W. Wcze\u015bniej g\u00f3rna Z2 205\u2013215 W, VE <87. \u017bywienie 90+ g/h od startu.\nWarmup\n- 5m ramp 105-210w intensity=warmup"
     },
     {
       "id": 170402702,
@@ -3904,10 +3904,10 @@
       "name": "Bakken A: 5\u00d712\u2032 (3:30)",
       "type": "WORKOUT",
       "sport_type": "Ride",
-      "planned_tss": 193,
+      "planned_tss": 189,
       "duration_hours": 3.5,
       "duration_formatted": "3h30m",
-      "workout_summary": "5m [target not shown] | [repeat not summarized] | 5\u00d7(12m [target not shown] + 4m [target not shown]) | [repeat not summarized] | 5m [target not shown]",
+      "workout_summary": "5m [target not shown] | [repeat not summarized] | 5\u00d7(12m [target not shown] + 6m [target not shown]) | 5m [target not shown]",
       "has_terrain": false
     },
     {
@@ -3958,12 +3958,12 @@
       "name": "Bakken B: 4\u00d715\u2032 (2 na 55\u201360 rpm), 3:45",
       "type": "WORKOUT",
       "sport_type": "Ride",
-      "planned_tss": 205,
+      "planned_tss": 203,
       "duration_hours": 3.75,
       "duration_formatted": "3h45m",
       "workout_summary": null,
       "has_terrain": false,
-      "description_preview": "Tydz. 3 (szczyt bloku): Bakken 60\u2032, bloki 2 i 4 na 55\u201360 rpm, najd\u0142u\u017csza sesja bloku. Bloki 265\u2013275 W. RZ\u0104DZI ODDECH: VE cel 95\u2013105, nigdy >107; BR \u226434. Kontrola kalibracji: w rozgrzewce przy 200 W VE 58\u201371; poza zakresem \u2192 steruj BR. VE >105 lub BR >34 \u2192 moc \u22125\u201310 W. Przerwy 4\u2032, siedz\u0105c. Reszta g\u00f3rna Z2 205\u2013215 W. \u017bywienie 90+ g/h.\nWarmup\n- 5m ramp 135-270w intensity=warmup"
+      "description_preview": "Tydz. 3 (szczyt bloku): Bakken 60\u2032, interwa\u0142y POD KONIEC sesji (start 2:16, po ok. 1700 kJ), bloki 2 i 4 na 55\u201360 rpm, najd\u0142u\u017csza sesja bloku. Bloki 265\u2013275 W, przerwy 6\u2032 180 W, siedz\u0105c. RZ\u0104DZI ODDECH: VE cel 95\u2013105, nigdy >107; BR \u226434. Kontrola kalibracji w pierwszej godzinie: przy 200 W VE 58\u201371; poza zakresem \u2192 steruj BR. VE >105 lub BR >34 \u2192 moc \u22125\u201310 W. Wcze\u015bniej g\u00f3rna Z2 205\u2013215 W, VE <87. \u017bywienie 90+ g/h od startu.\nWarmup\n- 5m ramp 105-210w intensity=warmup"
     },
     {
       "id": 170402896,
@@ -4050,10 +4050,10 @@
       "name": "Bakken A: 3\u00d715\u2032 (3:00)",
       "type": "WORKOUT",
       "sport_type": "Ride",
-      "planned_tss": 162,
+      "planned_tss": 159,
       "duration_hours": 3.0,
       "duration_formatted": "3h",
-      "workout_summary": "5m [target not shown] | [repeat not summarized] | 3\u00d7(15m [target not shown] + 4m [target not shown]) | [repeat not summarized] | 5m [target not shown]",
+      "workout_summary": "5m [target not shown] | [repeat not summarized] | 3\u00d7(15m [target not shown] + 6m [target not shown]) | 5m [target not shown]",
       "has_terrain": false
     },
     {
@@ -4193,11 +4193,11 @@
   ],
   "workout_summary_stats": {
     "attempted": 32,
-    "success": 11,
-    "patternA": 11,
+    "success": 10,
+    "patternA": 10,
     "patternB": 0,
     "bail_no_workout_doc": 10,
-    "bail_no_match": 21
+    "bail_no_match": 22
   },
   "weekly_summary": {
     "total_training_hours": 9.72,
