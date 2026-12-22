@@ -63,15 +63,15 @@
       "menstrual": "menstrual_phase and menstrual_phase_predicted are not on the 1-4 scale. Values: PERIOD, FOLLICULAR, OVULATION, LUTEAL, etc."
     },
     "quick_stats": {
-      "total_training_hours": 7.71,
-      "total_training_formatted": "7h42m",
-      "total_activities": 5,
-      "total_tss": 459
+      "total_training_hours": 9.72,
+      "total_training_formatted": "9h43m",
+      "total_activities": 6,
+      "total_tss": 548
     }
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-22T11:20:41.215800",
+    "last_updated": "2026-12-22T18:12:25.756730",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.139"
@@ -137,7 +137,7 @@
       },
       "tsb": {
         "status": "green",
-        "value": 6.2
+        "value": -3.5
       }
     },
     "signal_summary": {
@@ -172,24 +172,24 @@
   "history": {
     "available": true,
     "last_generated": "2026-12-18",
-    "age_days": 3,
+    "age_days": 4,
     "total_months": 35,
     "history_confidence": "high"
   },
   "summary": {
     "period_description": "Last 7 days of training (including today)",
     "note": "Duration calculated from API moving_time field.",
-    "total_duration_decimal_hours": 7.71,
-    "total_activities": 5,
+    "total_duration_decimal_hours": 9.72,
+    "total_activities": 6,
     "by_activity_type": {
       "VirtualRide": {
-        "duration_decimal_hours": 7.71,
-        "count": 5,
-        "tss": 459,
-        "distance_km": 238.5,
+        "duration_decimal_hours": 9.72,
+        "count": 6,
+        "tss": 548,
+        "distance_km": 300.4,
         "display": {
           "distance": {
-            "value": 238.5,
+            "value": 300.4,
             "unit": "km"
           }
         }
@@ -198,18 +198,18 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 68.44,
-      "atl": 62.23,
-      "tsb": 6.21,
-      "ramp_rate": 0.36,
-      "fitness_source": "Decayed from yesterday (today's planned workouts not yet completed)"
+      "ctl": 70.54,
+      "atl": 74.08,
+      "tsb": -3.54,
+      "ramp_rate": 1.39,
+      "fitness_source": "From Intervals.icu API (reflects completed workouts)"
     },
     "thresholds": {
       "eftp": 313.3,
       "w_prime": 27625,
       "w_prime_kj": 27.6,
       "p_max": 963,
-      "vo2max": null,
+      "vo2max": 59.0,
       "sports": {
         "cycling": {
           "lthr": 161,
@@ -275,7 +275,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 490,
+      "steps": 10219,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -295,7 +295,7 @@
     "rhr_baseline_28d": 39.9,
     "latest_hrv": 48.0,
     "latest_rhr": 42,
-    "acwr": 0.96,
+    "acwr": 1.1,
     "acwr_interpretation": "optimal",
     "acwr_scope": "live_retrospective",
     "acwr_readiness_eligible": false,
@@ -308,75 +308,75 @@
       "acute_days": 7,
       "chronic_days": 28
     },
-    "monotony": 0.84,
+    "monotony": 1.08,
     "monotony_interpretation": "normal",
     "primary_sport": "cycling",
-    "primary_sport_monotony": 0.84,
-    "primary_sport_tss_7d": 459.0,
-    "effective_monotony": 0.84,
+    "primary_sport_monotony": 1.08,
+    "primary_sport_tss_7d": 548.0,
+    "effective_monotony": 1.08,
     "multi_sport_detected": false,
-    "strain": 386.0,
-    "stress_tolerance": 4.6,
-    "load_recovery_ratio": 6.1,
-    "tss_7d_total": 459.0,
-    "tss_28d_total": 1908.0,
+    "strain": 592.0,
+    "stress_tolerance": 5.5,
+    "load_recovery_ratio": 7.3,
+    "tss_7d_total": 548.0,
+    "tss_28d_total": 1997.0,
     "zone_distribution_7d": {
-      "z1_hours": 1.64,
-      "z2_hours": 3.74,
-      "z3_hours": 0.71,
+      "z1_hours": 1.79,
+      "z2_hours": 5.58,
+      "z3_hours": 0.74,
       "z4_plus_hours": 1.62,
-      "total_hours": 7.71,
+      "total_hours": 9.72,
       "zone_basis": "power"
     },
-    "grey_zone_percentage": 9.2,
+    "grey_zone_percentage": 7.6,
     "grey_zone_note": "Gray Zone % (Z3/tempo) - minimize in polarized training",
-    "quality_intensity_percentage": 21.0,
+    "quality_intensity_percentage": 16.6,
     "quality_intensity_note": "Quality Intensity % (Z4+/threshold+) - target ~20% in polarized training",
-    "easy_time_ratio": 0.7,
+    "easy_time_ratio": 0.76,
     "easy_time_ratio_note": "Easy time (Z1+Z2) / Total - target ~80% in polarized training",
     "hard_days_this_week": 0,
     "hard_days_note": "Power ladder: z3+ >= 30min, z4+ >= 10min, z5+ >= 5min, z6+ >= 2min, z7 >= 1min. HR fallback (when no power): z4+ >= 10min, z5+ >= 5min. Per Seiler 3-zone model + Foster. HR-based days flagged with intensity_basis: hr",
     "seiler_tid_7d": {
-      "z1_seconds": 19390,
-      "z2_seconds": 2558,
-      "z3_seconds": 5817,
-      "z1_pct": 69.8,
-      "z2_pct": 9.2,
-      "z3_pct": 21.0,
-      "polarization_index": 2.2,
+      "z1_seconds": 26514,
+      "z2_seconds": 2649,
+      "z3_seconds": 5819,
+      "z1_pct": 75.8,
+      "z2_pct": 7.6,
+      "z3_pct": 16.6,
+      "polarization_index": 2.22,
       "classification": "Polarized",
       "zone_basis": "power"
     },
     "seiler_tid_7d_primary": {
-      "z1_seconds": 19390,
-      "z2_seconds": 2558,
-      "z3_seconds": 5817,
-      "z1_pct": 69.8,
-      "z2_pct": 9.2,
-      "z3_pct": 21.0,
-      "polarization_index": 2.2,
+      "z1_seconds": 26514,
+      "z2_seconds": 2649,
+      "z3_seconds": 5819,
+      "z1_pct": 75.8,
+      "z2_pct": 7.6,
+      "z3_pct": 16.6,
+      "polarization_index": 2.22,
       "classification": "Polarized",
       "zone_basis": "power",
       "sport": "cycling"
     },
     "seiler_tid_28d": {
-      "z1_seconds": 100450,
-      "z2_seconds": 10628,
-      "z3_seconds": 18964,
-      "z1_pct": 77.2,
-      "z2_pct": 8.2,
-      "z3_pct": 14.6,
+      "z1_seconds": 107574,
+      "z2_seconds": 10719,
+      "z3_seconds": 18966,
+      "z1_pct": 78.4,
+      "z2_pct": 7.8,
+      "z3_pct": 13.8,
       "polarization_index": 2.14,
       "classification": "Polarized",
       "zone_basis": "mixed"
     },
     "seiler_tid_28d_primary": {
-      "z1_seconds": 81152,
-      "z2_seconds": 10581,
-      "z3_seconds": 18915,
-      "z1_pct": 73.3,
-      "z2_pct": 9.6,
-      "z3_pct": 17.1,
+      "z1_seconds": 88276,
+      "z2_seconds": 10672,
+      "z3_seconds": 18917,
+      "z1_pct": 74.9,
+      "z2_pct": 9.1,
+      "z3_pct": 16.0,
       "polarization_index": 2.12,
       "classification": "Polarized",
       "zone_basis": "power",
@@ -384,23 +384,23 @@
     },
     "capability": {
       "durability": {
-        "mean_decoupling_7d": null,
-        "mean_decoupling_28d": 3.44,
+        "mean_decoupling_7d": 2.14,
+        "mean_decoupling_28d": 2.84,
         "high_drift_count_7d": 0,
         "high_drift_count_28d": 1,
-        "qualifying_sessions_7d": 1,
-        "qualifying_sessions_28d": 3,
-        "trend": null,
+        "qualifying_sessions_7d": 2,
+        "qualifying_sessions_28d": 4,
+        "trend": "stable",
         "reliability_limited": true,
-        "reliability_note": "insufficient qualifying sessions for alert evaluation: 7d N=1 (min 3), 28d N=3 (min 5)",
+        "reliability_note": "insufficient qualifying sessions for alert evaluation: 7d N=2 (min 3), 28d N=4 (min 5)",
         "note": "Steady-state power sessions only (VI <= 1.05, VI > 0, >= 90min, power data). Negative decoupling = strong durability. Trend compares 7d vs 28d mean (+/-1% = stable). Alerts require N28>=5 (alarm) or N7>=3 AND N28>=5 (declining warning) for statistical reliability."
       },
       "efficiency_factor": {
-        "mean_ef_7d": null,
+        "mean_ef_7d": 1.7,
         "mean_ef_28d": 1.74,
-        "qualifying_sessions_7d": 1,
-        "qualifying_sessions_28d": 5,
-        "trend": null,
+        "qualifying_sessions_7d": 2,
+        "qualifying_sessions_28d": 6,
+        "trend": "declining",
         "note": "Steady-state cycling sessions only (VI <= 1.05, VI > 0, >= 20min, power+HR data). Rising EF = improving aerobic efficiency. Compare like-for-like sessions only \u2014 EF varies with intensity. Trend compares 7d vs 28d mean (+/-0.03 = stable)."
       },
       "hrrc": {
@@ -414,9 +414,9 @@
       "tid_comparison": {
         "classification_7d": "Polarized",
         "classification_28d": "Polarized",
-        "pi_7d": 2.2,
+        "pi_7d": 2.22,
         "pi_28d": 2.14,
-        "pi_delta": 0.06,
+        "pi_delta": 0.08,
         "drift": "consistent",
         "note": "Compares 7d vs 28d Seiler TID to detect distribution shifts. pi_delta positive = more polarized acutely."
       },
@@ -599,11 +599,11 @@
       },
       "dfa_a1_profile": null
     },
-    "consistency_index": 0.6,
+    "consistency_index": 0.8,
     "consistency_details": {
       "planned_days": 5,
-      "completed_days": 4,
-      "matched_days": 3,
+      "completed_days": 5,
+      "matched_days": 4,
       "planned_dates": [
         "2026-12-16",
         "2026-12-17",
@@ -615,7 +615,8 @@
         "2026-12-16",
         "2026-12-17",
         "2026-12-19",
-        "2026-12-20"
+        "2026-12-20",
+        "2026-12-22"
       ]
     },
     "phase_detection": {
@@ -630,7 +631,7 @@
           "weeks_available": 4
         },
         "stream_2": {
-          "planned_tss_delta": 1.69,
+          "planned_tss_delta": 1.54,
           "hard_sessions_planned": 2,
           "current_week_hard_days_completed": 0,
           "current_week_hard_days_total": 2,
@@ -669,13 +670,13 @@
     "w_prime_kj": 27.6,
     "p_max": 963,
     "power_model_source": "wellness.sportInfo",
-    "vo2max": null,
-    "calculation_timestamp": "2026-12-22T11:20:41.214461",
+    "vo2max": 59.0,
+    "calculation_timestamp": "2026-12-22T18:12:25.755998",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
-      "activities_7d": 5,
-      "activities_28d": 33,
+      "activities_7d": 6,
+      "activities_28d": 34,
       "planned_workouts_7d": 6,
       "ftp_history_days": {
         "indoor": 45,
@@ -684,6 +685,80 @@
     }
   },
   "recent_activities": [
+    {
+      "id": "i226480807",
+      "date": "2026-12-22T16:24:01",
+      "type": "VirtualRide",
+      "name": "Z2 2h",
+      "duration_hours": 2.0,
+      "duration_formatted": "2h17s",
+      "distance_km": 61.87,
+      "tss": 89,
+      "intensity_factor": 66.77419,
+      "avg_power": 198,
+      "normalized_power": 207,
+      "avg_hr": 120,
+      "max_hr": 136,
+      "avg_cadence": 82.445404,
+      "avg_speed": 29.9,
+      "avg_speed_unit": "KPH",
+      "max_speed": 34.5,
+      "max_speed_unit": "KPH",
+      "avg_pace": null,
+      "avg_temp": null,
+      "avg_temp_unit": "C",
+      "weather": null,
+      "humidity": null,
+      "wind_speed": null,
+      "wind_speed_unit": "KMH",
+      "work_kj": 1472.0,
+      "calories": 1645,
+      "carbs_used": 301,
+      "carbs_ingested": null,
+      "variability_index": 1.0454545,
+      "decoupling": 1.0540502,
+      "efficiency_factor": 1.725,
+      "hrrc": null,
+      "elevation_m": null,
+      "display": {
+        "distance": {
+          "value": 61.87,
+          "unit": "km"
+        },
+        "elevation": null,
+        "avg_speed": {
+          "value": 29.9,
+          "unit": "km/h"
+        },
+        "max_speed": {
+          "value": 34.5,
+          "unit": "km/h"
+        }
+      },
+      "feel": null,
+      "rpe": null,
+      "effort_response": null,
+      "zone_distribution": {
+        "hr_zones": {
+          "z1_time": 636,
+          "z2_time": 6622,
+          "z3_time": 134,
+          "z4_time": 0,
+          "z5_time": 0
+        },
+        "power_zones": {
+          "z1_time": 520,
+          "z2_time": 6604,
+          "z3_time": 91,
+          "z4_time": 2,
+          "z5_time": 0,
+          "z6_time": 0,
+          "z7_time": 0
+        }
+      },
+      "has_intervals": false,
+      "has_dfa": false
+    },
     {
       "id": "i225276036",
       "date": "2026-12-20T09:40:32",
@@ -3498,7 +3573,7 @@
       "sleep_score": 93.0,
       "mental_energy": null,
       "avg_sleeping_hr": null,
-      "vo2max": null,
+      "vo2max": 59.0,
       "fatigue": null,
       "soreness": null,
       "stress": null,
@@ -3515,7 +3590,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 490,
+      "steps": 10219,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -3530,28 +3605,28 @@
     {
       "id": 170402528,
       "date": "2026-12-22",
-      "name": "Z2 2:30",
+      "name": "Z2 2h",
       "type": "WORKOUT",
       "sport_type": "Ride",
-      "planned_tss": 113,
-      "duration_hours": 2.5,
-      "duration_formatted": "2h30m",
+      "planned_tss": 89,
+      "duration_hours": 2.0,
+      "duration_formatted": "2h",
       "workout_summary": null,
       "has_terrain": false,
-      "description": "Blok progowy (Bakken), tydz. 1. G\u00f3rna Z2 205\u2013215 W, granica VE <87 (VT1).\n\nWarmup\n- 5m ramp 105-210w intensity=warmup\n\nMain Set 1x\n- 140m 205-215w intensity=interval\n\nCooldown\n- 5m ramp 210-105w intensity=cooldown"
+      "description": "Blok progowy (Bakken), tydz. 1. G\u00f3rna Z2 205\u2013215 W, granica VE <87 (VT1).\n\nWarmup\n- 5m ramp 105-210w intensity=warmup\n\nMain Set 1x\n- 110m 205-215w intensity=interval\n\nCooldown\n- 5m ramp 210-105w intensity=cooldown"
     },
     {
       "id": 170402532,
       "date": "2026-12-23",
-      "name": "Rampa Tymewear + Z2",
+      "name": "Bakken A: 4\u00d710\u2032 (2:30)",
       "type": "WORKOUT",
       "sport_type": "Ride",
-      "planned_tss": 128,
-      "duration_hours": 2.33,
-      "duration_formatted": "2h20m",
-      "workout_summary": null,
+      "planned_tss": 135,
+      "duration_hours": 2.5,
+      "duration_formatted": "2h30m",
+      "workout_summary": "5m [target not shown] | [repeat not summarized] | 4\u00d7(10m [target not shown] + 4m [target not shown]) | [repeat not summarized] | 5m [target not shown]",
       "has_terrain": false,
-      "description": "Test rampy Tymewear (Vital Pro), 20 W/min do odmowy, z kofein\u0105 jak zawsze. Moc startowa wg aplikacji \u2014 rampa w krokach jest orientacyjna. Po te\u015bcie 5\u2032 lu\u017ano, potem Z2 205\u2013215 W (VE <87). Wynik \u2192 nowe VT1/VT2/VO2max i korekta mocy Bakkena.\n\nWarmup\n- 5m ramp 90-180w intensity=warmup\n- 10m 180w intensity=warmup\n\nMain Set 1x\n- 15m ramp 150-450w intensity=interval\n\nMain Set 1x\n- 5m 150w intensity=recovery\n\nMain Set 1x\n- 100m 205-215w intensity=interval\n\nCooldown\n- 5m ramp 210-105w intensity=cooldown"
+      "description": "Tydz. 1 bloku, pierwszy Bakken (rampa Tymewear odwo\u0142ana). Bloki 265\u2013275 W. RZ\u0104DZI ODDECH: VE cel 95\u2013105, nigdy >107; BR \u226434. Kontrola kalibracji: w rozgrzewce przy 200 W VE powinno by\u0107 58\u201371; poza zakresem \u2192 steruj BR, nie VE. VE >105 lub BR >34 \u2192 moc \u22125\u201310 W. Przerwy 4\u2032 Z1\u2013Z2, siedz\u0105c. Reszta g\u00f3rna Z2 205\u2013215 W.\n\nWarmup\n- 5m ramp 135-270w intensity=warmup\n\nMain Set 1x\n- 20m 205-215w intensity=interval\n\nMain Set 4x\n- 10m 265-275w intensity=interval\n- 4m 180w intensity=recovery\n\nMain Set 1x\n- 64m 205-215w intensity=interval\n\nCooldown\n- 5m ramp 210-105w intensity=cooldown"
     },
     {
       "id": 170402537,
@@ -3598,15 +3673,15 @@
     {
       "id": 170402552,
       "date": "2026-12-25",
-      "name": "Bakken A: 4\u00d710\u2032",
+      "name": "Z2 2:00",
       "type": "WORKOUT",
       "sport_type": "Ride",
-      "planned_tss": 135,
-      "duration_hours": 2.5,
-      "duration_formatted": "2h30m",
-      "workout_summary": "5m [target not shown] | [repeat not summarized] | 4\u00d7(10m [target not shown] + 4m [target not shown]) | [repeat not summarized] | 5m [target not shown]",
+      "planned_tss": 89,
+      "duration_hours": 2.0,
+      "duration_formatted": "2h",
+      "workout_summary": null,
       "has_terrain": false,
-      "description": "Bakken: bloki przy 265\u2013275 W \u2014 moc robocza, do korekty po rampie 23 XII. RZ\u0104DZI VE: cel 95\u2013105, nigdy >107 (VT2). VE >105 \u2192 moc \u22125\u201310 W. Przerwy 4\u2032 Z1\u2013Z2, siedz\u0105c, bez szarpania. Reszta g\u00f3rna Z2 205\u2013215 W.\n\nWarmup\n- 5m ramp 135-270w intensity=warmup\n\nMain Set 1x\n- 20m 205-215w intensity=interval\n\nMain Set 4x\n- 10m 265-275w intensity=interval\n- 4m 180w intensity=recovery\n\nMain Set 1x\n- 64m 205-215w intensity=interval\n\nCooldown\n- 5m ramp 210-105w intensity=cooldown"
+      "description": "G\u00f3rna Z2 205\u2013215 W, VE <87 (przy kontroli kalibracji: VE przy 200 W 58\u201371).\n\nWarmup\n- 5m ramp 105-210w intensity=warmup\n\nMain Set 1x\n- 110m 205-215w intensity=interval\n\nCooldown\n- 5m ramp 210-105w intensity=cooldown"
     },
     {
       "id": 170402553,
@@ -3687,7 +3762,7 @@
       "duration_formatted": "3h30m",
       "workout_summary": "5m [target not shown] | [repeat not summarized] | 5\u00d7(10m [target not shown] + 4m [target not shown]) | [repeat not summarized] | 5m [target not shown]",
       "has_terrain": false,
-      "description": "Bakken: bloki przy 265\u2013275 W \u2014 moc robocza, do korekty po rampie 23 XII. RZ\u0104DZI VE: cel 95\u2013105, nigdy >107 (VT2). VE >105 \u2192 moc \u22125\u201310 W. Przerwy 4\u2032 Z1\u2013Z2, siedz\u0105c. Reszta g\u00f3rna Z2 205\u2013215 W.\n\nWarmup\n- 5m ramp 135-270w intensity=warmup\n\nMain Set 1x\n- 20m 205-215w intensity=interval\n\nMain Set 5x\n- 10m 265-275w intensity=interval\n- 4m 180w intensity=recovery\n\nMain Set 1x\n- 110m 205-215w intensity=interval\n\nCooldown\n- 5m ramp 210-105w intensity=cooldown"
+      "description": "Tydz. 2: Bakken 50\u2032. Bloki 265\u2013275 W. RZ\u0104DZI ODDECH: VE cel 95\u2013105, nigdy >107; BR \u226434. Kontrola kalibracji: w rozgrzewce przy 200 W VE 58\u201371; poza zakresem \u2192 steruj BR. VE >105 lub BR >34 \u2192 moc \u22125\u201310 W. Przerwy 4\u2032 Z1\u2013Z2, siedz\u0105c. Reszta g\u00f3rna Z2 205\u2013215 W.\n\nWarmup\n- 5m ramp 135-270w intensity=warmup\n\nMain Set 1x\n- 20m 205-215w intensity=interval\n\nMain Set 5x\n- 10m 265-275w intensity=interval\n- 4m 180w intensity=recovery\n\nMain Set 1x\n- 110m 205-215w intensity=interval\n\nCooldown\n- 5m ramp 210-105w intensity=cooldown"
     },
     {
       "id": 170402697,
@@ -3742,7 +3817,7 @@
       "duration_formatted": "3h30m",
       "workout_summary": null,
       "has_terrain": false,
-      "description_preview": "Bakken: bloki przy 265\u2013275 W \u2014 moc robocza, do korekty po rampie 23 XII; bloki 2 i 4 na 55\u201360 rpm. RZ\u0104DZI VE: cel 95\u2013105, nigdy >107 (VT2). VE >105 \u2192 moc \u22125\u201310 W. Przerwy 4\u2032, siedz\u0105c. Reszta g\u00f3rna Z2 205\u2013215 W.\nWarmup\n- 5m ramp 135-270w intensity=warmup"
+      "description_preview": "Tydz. 2: Bakken 48\u2032, bloki 2 i 4 na 55\u201360 rpm. Bloki 265\u2013275 W. RZ\u0104DZI ODDECH: VE cel 95\u2013105, nigdy >107; BR \u226434. Kontrola kalibracji: w rozgrzewce przy 200 W VE 58\u201371; poza zakresem \u2192 steruj BR. VE >105 lub BR >34 \u2192 moc \u22125\u201310 W. Przerwy 4\u2032, siedz\u0105c. Reszta g\u00f3rna Z2 205\u2013215 W.\nWarmup\n- 5m ramp 135-270w intensity=warmup"
     },
     {
       "id": 170402702,
@@ -3880,15 +3955,15 @@
     {
       "id": 170402893,
       "date": "2027-01-07",
-      "name": "Bakken B: 4\u00d715\u2032 (2 na 55\u201360 rpm), 3:30",
+      "name": "Bakken B: 4\u00d715\u2032 (2 na 55\u201360 rpm), 3:45",
       "type": "WORKOUT",
       "sport_type": "Ride",
-      "planned_tss": 193,
-      "duration_hours": 3.5,
-      "duration_formatted": "3h30m",
+      "planned_tss": 205,
+      "duration_hours": 3.75,
+      "duration_formatted": "3h45m",
       "workout_summary": null,
       "has_terrain": false,
-      "description_preview": "Bakken: bloki przy 265\u2013275 W \u2014 moc robocza, korekta po rampie 23 XII; bloki 2 i 4 na 55\u201360 rpm. RZ\u0104DZI VE: cel 95\u2013105, nigdy >107 (VT2). VE >105 \u2192 moc \u22125\u201310 W. Przerwy 4\u2032, siedz\u0105c. Reszta g\u00f3rna Z2 205\u2013215 W.\nWarmup\n- 5m ramp 135-270w intensity=warmup"
+      "description_preview": "Tydz. 3 (szczyt bloku): Bakken 60\u2032, bloki 2 i 4 na 55\u201360 rpm, najd\u0142u\u017csza sesja bloku. Bloki 265\u2013275 W. RZ\u0104DZI ODDECH: VE cel 95\u2013105, nigdy >107; BR \u226434. Kontrola kalibracji: w rozgrzewce przy 200 W VE 58\u201371; poza zakresem \u2192 steruj BR. VE >105 lub BR >34 \u2192 moc \u22125\u201310 W. Przerwy 4\u2032, siedz\u0105c. Reszta g\u00f3rna Z2 205\u2013215 W. \u017bywienie 90+ g/h.\nWarmup\n- 5m ramp 135-270w intensity=warmup"
     },
     {
       "id": 170402896,
@@ -3908,12 +3983,12 @@
       "name": "PP Zwift zima #2 (pag\u00f3rki 40\u201350 km)",
       "type": "WORKOUT",
       "sport_type": "Ride",
-      "planned_tss": 145,
-      "duration_hours": 1.5,
-      "duration_formatted": "1h30m",
+      "planned_tss": 176,
+      "duration_hours": 2.25,
+      "duration_formatted": "2h15m",
       "workout_summary": null,
       "has_terrain": false,
-      "description_preview": "Puchar Polski Zwift, cykl zimowy, wy\u015bcig 2. Trasa pag\u00f3rkowata 40\u201350 km \u2014 czas szacunkowy [d]: 1:10\u20131:30. Bikarbonat i kofeina wg standardu. Sufit HR 170 przez pierwsze 20\u2032. Rozgrzewka min. 25\u2032 z 2\u20133 akcentami."
+      "description_preview": "Puchar Polski Zwift, cykl zimowy, wy\u015bcig 2. Trasa pag\u00f3rkowata 40\u201350 km, czas szacunkowy [d]: 1:10\u20131:30. Bikarbonat i kofeina wg standardu. Sufit HR 170 przez pierwsze 20\u2032. Rozgrzewka min. 25\u2032 z 2\u20133 akcentami. Tydz. 3 (szczyt): PO WY\u015aCIGU 45\u2032 Z2 195\u2013210 W. Load: wy\u015bcig 145 + Z2 ok. 31 (szacunek)."
     },
     {
       "id": 170402901,
@@ -3972,13 +4047,13 @@
     {
       "id": 170403062,
       "date": "2027-01-12",
-      "name": "Bakken A: 4\u00d715\u2032 (3:30)",
+      "name": "Bakken A: 3\u00d715\u2032 (3:00)",
       "type": "WORKOUT",
       "sport_type": "Ride",
-      "planned_tss": 193,
-      "duration_hours": 3.5,
-      "duration_formatted": "3h30m",
-      "workout_summary": "5m [target not shown] | [repeat not summarized] | 4\u00d7(15m [target not shown] + 4m [target not shown]) | [repeat not summarized] | 5m [target not shown]",
+      "planned_tss": 162,
+      "duration_hours": 3.0,
+      "duration_formatted": "3h",
+      "workout_summary": "5m [target not shown] | [repeat not summarized] | 3\u00d7(15m [target not shown] + 4m [target not shown]) | [repeat not summarized] | 5m [target not shown]",
       "has_terrain": false
     },
     {
@@ -4026,14 +4101,15 @@
     {
       "id": 170403067,
       "date": "2027-01-14",
-      "name": "Bakken B: 3\u00d712\u2032 (1 na 55\u201360 rpm)",
+      "name": "Z2 1:30 (D-2 przed czas\u00f3wk\u0105)",
       "type": "WORKOUT",
       "sport_type": "Ride",
-      "planned_tss": 110,
-      "duration_hours": 2.0,
-      "duration_formatted": "2h",
-      "workout_summary": "5m [target not shown] | [repeat not summarized] | 3\u00d7(12m [target not shown] + 4m [target not shown]) | [repeat not summarized] | 5m [target not shown]",
-      "has_terrain": false
+      "planned_tss": 62,
+      "duration_hours": 1.5,
+      "duration_formatted": "1h30m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description_preview": "D-2 przed czas\u00f3wk\u0105 24 km: lekko, bez akcent\u00f3w. Z2 195\u2013210 W, VE <87.\nWarmup\n- 5m ramp 100-200w intensity=warmup"
     },
     {
       "id": 170403068,
@@ -4071,7 +4147,7 @@
       "duration_formatted": "0s",
       "workout_summary": null,
       "has_terrain": false,
-      "description_preview": "Przed obozem ustawi\u0107 w intervals.icu osobne FTP na jazd\u0119 na zewn\u0105trz (indoor zostaje). R\u00f3\u017cnica trena\u017cer\u2013szosa u Mirka 6\u201310% [a]. Warto\u015b\u0107 do ustalenia po rampie 23 XII."
+      "description_preview": "Przed obozem ustawi\u0107 w intervals.icu osobne FTP na jazd\u0119 na zewn\u0105trz (indoor zostaje 310 W). R\u00f3\u017cnica trena\u017cer\u2013szosa u Mirka 6\u201310% [a]. Podstawa: dane z jazd na zewn\u0105trz VIII\u2013X (CP 329, 20\u2032 349 W) i czas\u00f3wka 16 I; rampa Tymewear przeniesiona na okres po Calpe."
     },
     {
       "id": 170403074,
@@ -4117,17 +4193,17 @@
   ],
   "workout_summary_stats": {
     "attempted": 32,
-    "success": 12,
-    "patternA": 12,
+    "success": 11,
+    "patternA": 11,
     "patternB": 0,
     "bail_no_workout_doc": 10,
-    "bail_no_match": 20
+    "bail_no_match": 21
   },
   "weekly_summary": {
-    "total_training_hours": 7.71,
-    "total_training_formatted": "7h42m",
-    "total_tss": 459,
-    "activities_count": 5,
+    "total_training_hours": 9.72,
+    "total_training_formatted": "9h43m",
+    "total_tss": 548,
+    "activities_count": 6,
     "avg_hrv": 59.4,
     "avg_resting_hr": 38.9
   },

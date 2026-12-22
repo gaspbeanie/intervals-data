@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T11:20:40.104369",
+  "generated_at": "2026-12-22T18:12:24.395836",
   "schema_version": 1,
   "version": "3.139",
   "script_hash": "643c6e9c8b36",
@@ -3062,6 +3062,34 @@
         }
       ],
       "zone_basis": "power"
+    },
+    {
+      "activity_id": "i226480807",
+      "date": "2026-12-22",
+      "start_datetime": "2026-12-22T16:24:01",
+      "type": "VirtualRide",
+      "name": "Z2 2h",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 7538,
+          "moving_secs": 7450,
+          "start_secs": 0,
+          "end_secs": 7538,
+          "avg_power": 197,
+          "max_power": 327,
+          "avg_hr": 119,
+          "max_hr": 136,
+          "min_hr": 71,
+          "avg_cadence": 81.25564,
+          "zone": 2,
+          "w_bal_start": 22700,
+          "w_bal_end": 22699,
+          "training_load": 89.38641
+        }
+      ],
+      "zone_basis": "power"
     }
   ],
   "fetch_state": {
@@ -3338,12 +3366,32 @@
         "source_icu_sync_date": "2026-12-20T11:25:10.345+00:00"
       },
       "streams": {
-        "attempts": 9,
+        "attempts": 10,
         "first_seen": "2026-12-20T11:59:26.707227",
-        "last_attempt": "2026-12-22T11:20:40.104369",
+        "last_attempt": "2026-12-22T18:12:24.395836",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-22T11:50:40.104369"
+        "next_retry_at": "2026-12-22T18:42:24.395836"
+      }
+    },
+    "i226480807": {
+      "date": "2026-12-22",
+      "paired_planned": true,
+      "intervals": {
+        "attempts": 1,
+        "first_seen": "2026-12-22T18:12:24.395836",
+        "last_attempt": "2026-12-22T18:12:24.395836",
+        "status": "ok",
+        "reason": "ok",
+        "source_icu_sync_date": "2026-12-22T17:30:07.781+00:00"
+      },
+      "streams": {
+        "attempts": 1,
+        "first_seen": "2026-12-22T18:12:24.395836",
+        "last_attempt": "2026-12-22T18:12:24.395836",
+        "status": "pending",
+        "reason": "no_data",
+        "next_retry_at": "2026-12-22T18:17:24.395836"
       }
     }
   }
