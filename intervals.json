@@ -1,39 +1,11 @@
 {
-  "generated_at": "2026-12-21T22:57:02.731891",
+  "generated_at": "2026-12-22T03:48:43.058765",
   "schema_version": 1,
   "version": "3.139",
   "script_hash": "643c6e9c8b36",
   "scan_hours": 72,
   "retention_days": 14,
   "activities": [
-    {
-      "activity_id": "i219537022",
-      "date": "2026-12-07",
-      "start_datetime": "2026-12-07T15:54:29",
-      "type": "VirtualRide",
-      "name": "Rower stacj.",
-      "interval_summary": null,
-      "intervals": [
-        {
-          "type": "RECOVERY",
-          "duration_secs": 5576,
-          "moving_secs": 5576,
-          "start_secs": 0,
-          "end_secs": 5576,
-          "avg_power": 194,
-          "max_power": 334,
-          "avg_hr": 115,
-          "max_hr": 131,
-          "min_hr": 69,
-          "avg_cadence": 82.27699,
-          "zone": 2,
-          "w_bal_start": 22700,
-          "w_bal_end": 22699,
-          "training_load": 63.9484
-        }
-      ],
-      "zone_basis": "power"
-    },
     {
       "activity_id": "i220012383",
       "date": "2026-12-08",
@@ -3093,24 +3065,6 @@
     }
   ],
   "fetch_state": {
-    "i219537022": {
-      "date": "2026-12-07",
-      "intervals": {
-        "attempts": 1,
-        "first_seen": "2026-12-07T21:42:59.486776",
-        "last_attempt": "2026-12-07T21:42:59.486776",
-        "status": "ok",
-        "reason": "ok",
-        "source_icu_sync_date": "2026-12-07T16:28:11.491+00:00"
-      },
-      "streams": {
-        "attempts": 7,
-        "first_seen": "2026-12-07T21:42:59.486776",
-        "last_attempt": "2026-12-11T01:55:03.153680",
-        "status": "tombstone",
-        "reason": "retry_expired"
-      }
-    },
     "i220012383": {
       "date": "2026-12-08",
       "paired_planned": true,
@@ -3366,12 +3320,12 @@
         "source_icu_sync_date": "2026-12-19T15:07:44.517+00:00"
       },
       "streams": {
-        "attempts": 11,
+        "attempts": 12,
         "first_seen": "2026-12-19T18:44:43.736159",
-        "last_attempt": "2026-12-21T22:57:02.731891",
+        "last_attempt": "2026-12-22T03:48:43.058765",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-21T23:27:02.731891"
+        "next_retry_at": "2026-12-22T04:18:43.058765"
       }
     },
     "i225276036": {
@@ -3385,12 +3339,12 @@
         "source_icu_sync_date": "2026-12-20T11:25:10.345+00:00"
       },
       "streams": {
-        "attempts": 7,
+        "attempts": 8,
         "first_seen": "2026-12-20T11:59:26.707227",
-        "last_attempt": "2026-12-21T22:57:02.731891",
+        "last_attempt": "2026-12-22T03:48:43.058765",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-21T23:27:02.731891"
+        "next_retry_at": "2026-12-22T04:18:43.058765"
       }
     }
   }
