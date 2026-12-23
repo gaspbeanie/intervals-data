@@ -71,7 +71,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-23T03:35:18.711387",
+    "last_updated": "2026-12-23T10:49:42.864702",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.139"
@@ -107,21 +107,21 @@
     "priority": 3,
     "signals": {
       "hrv": {
-        "status": "unavailable",
-        "value": null,
-        "baseline_7d": 55.5,
-        "delta_pct": null
+        "status": "green",
+        "value": 67.0,
+        "baseline_7d": 57.1,
+        "delta_pct": 17.3
       },
       "rhr": {
         "status": "green",
-        "value": 41,
-        "baseline_7d": 39,
-        "delta_bpm": 2
+        "value": 40,
+        "baseline_7d": 38.9,
+        "delta_bpm": 1.1
       },
       "sleep": {
-        "status": "unavailable",
-        "hours": null,
-        "quality": null
+        "status": "green",
+        "hours": 9.98,
+        "quality": 2
       },
       "acwr": {
         "status": "green",
@@ -131,9 +131,9 @@
         "current_day_load_included": false
       },
       "ri": {
-        "status": "unavailable",
-        "value": null,
-        "value_yesterday": 0.86
+        "status": "green",
+        "value": 1.14,
+        "value_yesterday": 0.84
       },
       "tsb": {
         "status": "green",
@@ -141,10 +141,10 @@
       }
     },
     "signal_summary": {
-      "green": 3,
+      "green": 6,
       "amber": 0,
       "red": 0,
-      "unavailable": 3
+      "unavailable": 0
     },
     "phase_context": {
       "phase": "Build",
@@ -154,7 +154,7 @@
     },
     "race_week_defers": false,
     "modification": null,
-    "reason": "P3 green light. 3 green, 0 amber (threshold 3), 0 red.",
+    "reason": "P3 green light. 6 green, 0 amber (threshold 3), 0 red.",
     "alarm_refs": []
   },
   "health_context": {
@@ -253,12 +253,12 @@
           "unit": "kg"
         }
       },
-      "resting_hr": 41,
-      "hrv": null,
-      "sleep_quality": null,
-      "sleep_hours": null,
-      "sleep_formatted": null,
-      "sleep_score": null,
+      "resting_hr": 40,
+      "hrv": 67.0,
+      "sleep_quality": 2,
+      "sleep_hours": 9.98,
+      "sleep_formatted": "9h59m",
+      "sleep_score": 86.0,
       "fatigue": null,
       "soreness": null,
       "stress": null,
@@ -275,7 +275,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 11,
+      "steps": 109,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -287,14 +287,14 @@
     }
   },
   "derived_metrics": {
-    "recovery_index": null,
-    "recovery_index_yesterday": 0.86,
-    "hrv_baseline_7d": 55.5,
-    "rhr_baseline_7d": 39,
-    "hrv_baseline_28d": 59.5,
+    "recovery_index": 1.14,
+    "recovery_index_yesterday": 0.84,
+    "hrv_baseline_7d": 57.1,
+    "rhr_baseline_7d": 38.9,
+    "hrv_baseline_28d": 59.8,
     "rhr_baseline_28d": 39.9,
-    "latest_hrv": null,
-    "latest_rhr": 41,
+    "latest_hrv": 67.0,
+    "latest_rhr": 40,
     "acwr": 0.95,
     "acwr_interpretation": "optimal",
     "acwr_scope": "live_retrospective",
@@ -317,7 +317,7 @@
     "multi_sport_detected": false,
     "strain": 377.0,
     "stress_tolerance": 4.5,
-    "load_recovery_ratio": null,
+    "load_recovery_ratio": 4.0,
     "tss_7d_total": 454.0,
     "tss_28d_total": 1910.0,
     "zone_distribution_7d": {
@@ -670,9 +670,9 @@
     "p_max": 963,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-23T03:35:18.710450",
+    "calculation_timestamp": "2026-12-23T10:49:42.863987",
     "data_quality": {
-      "hrv_data_points": 6,
+      "hrv_data_points": 7,
       "rhr_data_points": 7,
       "activities_7d": 5,
       "activities_28d": 33,
@@ -3489,13 +3489,13 @@
       "display": {
         "weight": null
       },
-      "resting_hr": 41,
-      "hrv_rmssd": null,
+      "resting_hr": 40,
+      "hrv_rmssd": 67.0,
       "hrv_sdnn": null,
-      "sleep_hours": null,
-      "sleep_formatted": null,
-      "sleep_quality": null,
-      "sleep_score": null,
+      "sleep_hours": 9.98,
+      "sleep_formatted": "9h59m",
+      "sleep_quality": 2,
+      "sleep_score": 86.0,
       "mental_energy": null,
       "avg_sleeping_hr": null,
       "vo2max": null,
@@ -3515,7 +3515,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 11,
+      "steps": 109,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -3530,7 +3530,7 @@
     {
       "id": 170402532,
       "date": "2026-12-23",
-      "name": "Bakken A: 4\u00d710\u2032 (2:30)",
+      "name": "subVT2 A: 4\u00d710\u2032 (2:30)",
       "type": "WORKOUT",
       "sport_type": "Ride",
       "planned_tss": 133,
@@ -3538,7 +3538,7 @@
       "duration_formatted": "2h30m",
       "workout_summary": "5m [target not shown] | [repeat not summarized] | 4\u00d7(10m [target not shown] + 6m [target not shown]) | 5m [target not shown]",
       "has_terrain": false,
-      "description": "Tydz. 1, pierwszy Bakken: 40\u2032, interwa\u0142y POD KONIEC sesji (start 1:21, po ok. 1000 kJ). Bloki 265\u2013275 W, przerwy 6\u2032 180 W, siedz\u0105c. Zacznij od 265 W. RZ\u0104DZI ODDECH: VE cel 95\u2013105, nigdy >107; BR \u226434. Kontrola kalibracji w pierwszej godzinie: przy 200 W VE 58\u201371; poza zakresem \u2192 steruj BR. VE >105 lub BR >34 \u2192 moc \u22125\u201310 W. Wcze\u015bniej g\u00f3rna Z2 205\u2013215 W, VE <87. \u017bywienie 90+ g/h od startu.\n\nWarmup\n- 5m ramp 105-210w intensity=warmup\n\nMain Set 1x\n- 76m 205-215w intensity=interval\n\nMain Set 4x\n- 10m 265-275w intensity=interval\n- 6m 180w intensity=recovery\n\nCooldown\n- 5m ramp 180-90w intensity=cooldown"
+      "description": "Tydz. 1, pierwszy subVT2: 40\u2032, interwa\u0142y POD KONIEC sesji (start 1:21, po ok. 1000 kJ). Bloki 265\u2013275 W, przerwy 6\u2032 180 W, siedz\u0105c. Zacznij od 265 W. RZ\u0104DZI ODDECH: VE cel 95\u2013105, nigdy >107; BR \u226434. Kontrola kalibracji w pierwszej godzinie: przy 200 W VE 58\u201371; poza zakresem \u2192 steruj BR. VE >105 lub BR >34 \u2192 moc \u22125\u201310 W. Wcze\u015bniej g\u00f3rna Z2 205\u2013215 W, VE <87. \u017bywienie 90+ g/h od startu.\n\nWarmup\n- 5m ramp 105-210w intensity=warmup\n\nMain Set 1x\n- 76m 205-215w intensity=interval\n\nMain Set 4x\n- 10m 265-275w intensity=interval\n- 6m 180w intensity=recovery\n\nCooldown\n- 5m ramp 180-90w intensity=cooldown"
     },
     {
       "id": 170402537,
@@ -3598,7 +3598,7 @@
     {
       "id": 170402553,
       "date": "2026-12-26",
-      "name": "Bakken B: 4\u00d710\u2032 (2 na 55\u201360 rpm), 3:30",
+      "name": "subVT2 B: 4\u00d710\u2032 (2 na 55\u201360 rpm), 3:30",
       "type": "WORKOUT",
       "sport_type": "Ride",
       "planned_tss": 179,
@@ -3606,7 +3606,7 @@
       "duration_formatted": "3h30m",
       "workout_summary": null,
       "has_terrain": false,
-      "description": "Tydz. 1, drugi Bakken: 40\u2032, interwa\u0142y POD KONIEC sesji (start 2:21, po ok. 1760 kJ), bloki 2 i 4 na 55\u201360 rpm. Bloki 265\u2013275 W, przerwy 6\u2032 180 W, siedz\u0105c. RZ\u0104DZI ODDECH: VE cel 95\u2013105, nigdy >107; BR \u226434. Kontrola kalibracji w pierwszej godzinie: przy 200 W VE 58\u201371; poza zakresem \u2192 steruj BR. VE >105 lub BR >34 \u2192 moc \u22125\u201310 W. Wcze\u015bniej g\u00f3rna Z2 205\u2013215 W, VE <87. \u017bywienie 90+ g/h od startu.\n\nWarmup\n- 5m ramp 105-210w intensity=warmup\n\nMain Set 1x\n- 136m 205-215w intensity=interval\n\nMain Set 2x\n- 10m 265-275w intensity=interval\n- 6m 180w intensity=recovery\n- 10m 265-275w 55-60rpm intensity=interval\n- 6m 180w intensity=recovery\n\nCooldown\n- 5m ramp 180-90w intensity=cooldown"
+      "description": "Tydz. 1, drugi subVT2: 40\u2032, interwa\u0142y POD KONIEC sesji (start 2:21, po ok. 1760 kJ), bloki 2 i 4 na 55\u201360 rpm. Bloki 265\u2013275 W, przerwy 6\u2032 180 W, siedz\u0105c. RZ\u0104DZI ODDECH: VE cel 95\u2013105, nigdy >107; BR \u226434. Kontrola kalibracji w pierwszej godzinie: przy 200 W VE 58\u201371; poza zakresem \u2192 steruj BR. VE >105 lub BR >34 \u2192 moc \u22125\u201310 W. Wcze\u015bniej g\u00f3rna Z2 205\u2013215 W, VE <87. \u017bywienie 90+ g/h od startu.\n\nWarmup\n- 5m ramp 105-210w intensity=warmup\n\nMain Set 1x\n- 136m 205-215w intensity=interval\n\nMain Set 2x\n- 10m 265-275w intensity=interval\n- 6m 180w intensity=recovery\n- 10m 265-275w 55-60rpm intensity=interval\n- 6m 180w intensity=recovery\n\nCooldown\n- 5m ramp 180-90w intensity=cooldown"
     },
     {
       "id": 170402555,
@@ -3666,7 +3666,7 @@
     {
       "id": 170402696,
       "date": "2026-12-29",
-      "name": "Bakken A: 5\u00d710\u2032 (3:30)",
+      "name": "subVT2 A: 5\u00d710\u2032 (3:30)",
       "type": "WORKOUT",
       "sport_type": "Ride",
       "planned_tss": 184,
@@ -3674,7 +3674,7 @@
       "duration_formatted": "3h30m",
       "workout_summary": "5m [target not shown] | [repeat not summarized] | 5\u00d7(10m [target not shown] + 6m [target not shown]) | 5m [target not shown]",
       "has_terrain": false,
-      "description": "Tydz. 2: Bakken 50\u2032, interwa\u0142y POD KONIEC sesji (start 2:05, po ok. 1560 kJ). Bloki 265\u2013275 W, przerwy 6\u2032 180 W, siedz\u0105c. RZ\u0104DZI ODDECH: VE cel 95\u2013105, nigdy >107; BR \u226434. Kontrola kalibracji w pierwszej godzinie: przy 200 W VE 58\u201371; poza zakresem \u2192 steruj BR. VE >105 lub BR >34 \u2192 moc \u22125\u201310 W. Wcze\u015bniej g\u00f3rna Z2 205\u2013215 W, VE <87. \u017bywienie 90+ g/h od startu.\n\nWarmup\n- 5m ramp 105-210w intensity=warmup\n\nMain Set 1x\n- 120m 205-215w intensity=interval\n\nMain Set 5x\n- 10m 265-275w intensity=interval\n- 6m 180w intensity=recovery\n\nCooldown\n- 5m ramp 180-90w intensity=cooldown"
+      "description": "Tydz. 2: subVT2 50\u2032, interwa\u0142y POD KONIEC sesji (start 2:05, po ok. 1560 kJ). Bloki 265\u2013275 W, przerwy 6\u2032 180 W, siedz\u0105c. RZ\u0104DZI ODDECH: VE cel 95\u2013105, nigdy >107; BR \u226434. Kontrola kalibracji w pierwszej godzinie: przy 200 W VE 58\u201371; poza zakresem \u2192 steruj BR. VE >105 lub BR >34 \u2192 moc \u22125\u201310 W. Wcze\u015bniej g\u00f3rna Z2 205\u2013215 W, VE <87. \u017bywienie 90+ g/h od startu.\n\nWarmup\n- 5m ramp 105-210w intensity=warmup\n\nMain Set 1x\n- 120m 205-215w intensity=interval\n\nMain Set 5x\n- 10m 265-275w intensity=interval\n- 6m 180w intensity=recovery\n\nCooldown\n- 5m ramp 180-90w intensity=cooldown"
     },
     {
       "id": 170402697,
@@ -3721,7 +3721,7 @@
     {
       "id": 170402701,
       "date": "2026-12-31",
-      "name": "Bakken B: 4\u00d712\u2032 (2 na 55\u201360 rpm), 3:30",
+      "name": "subVT2 B: 4\u00d712\u2032 (2 na 55\u201360 rpm), 3:30",
       "type": "WORKOUT",
       "sport_type": "Ride",
       "planned_tss": 184,
@@ -3729,7 +3729,7 @@
       "duration_formatted": "3h30m",
       "workout_summary": null,
       "has_terrain": false,
-      "description_preview": "Tydz. 2: Bakken 48\u2032, interwa\u0142y POD KONIEC sesji (start 2:13, po ok. 1660 kJ), bloki 2 i 4 na 55\u201360 rpm. Bloki 265\u2013275 W, przerwy 6\u2032 180 W, siedz\u0105c. RZ\u0104DZI ODDECH: VE cel 95\u2013105, nigdy >107; BR \u226434. Kontrola kalibracji w pierwszej godzinie: przy 200 W VE 58\u201371; poza zakresem \u2192 steruj BR. VE >105 lub BR >34 \u2192 moc \u22125\u201310 W. Wcze\u015bniej g\u00f3rna Z2 205\u2013215 W, VE <87. \u017bywienie 90+ g/h od startu.\nWarmup\n- 5m ramp 105-210w intensity=warmup"
+      "description_preview": "Tydz. 2: subVT2 48\u2032, interwa\u0142y POD KONIEC sesji (start 2:13, po ok. 1660 kJ), bloki 2 i 4 na 55\u201360 rpm. Bloki 265\u2013275 W, przerwy 6\u2032 180 W, siedz\u0105c. RZ\u0104DZI ODDECH: VE cel 95\u2013105, nigdy >107; BR \u226434. Kontrola kalibracji w pierwszej godzinie: przy 200 W VE 58\u201371; poza zakresem \u2192 steruj BR. VE >105 lub BR >34 \u2192 moc \u22125\u201310 W. Wcze\u015bniej g\u00f3rna Z2 205\u2013215 W, VE <87. \u017bywienie 90+ g/h od startu.\nWarmup\n- 5m ramp 105-210w intensity=warmup"
     },
     {
       "id": 170402702,
@@ -3813,7 +3813,7 @@
     {
       "id": 170402875,
       "date": "2027-01-05",
-      "name": "Bakken A: 5\u00d712\u2032 (3:30)",
+      "name": "subVT2 A: 5\u00d712\u2032 (3:30)",
       "type": "WORKOUT",
       "sport_type": "Ride",
       "planned_tss": 189,
@@ -3867,7 +3867,7 @@
     {
       "id": 170402893,
       "date": "2027-01-07",
-      "name": "Bakken B: 4\u00d715\u2032 (2 na 55\u201360 rpm), 3:45",
+      "name": "subVT2 B: 4\u00d715\u2032 (2 na 55\u201360 rpm), 3:45",
       "type": "WORKOUT",
       "sport_type": "Ride",
       "planned_tss": 203,
@@ -3875,7 +3875,7 @@
       "duration_formatted": "3h45m",
       "workout_summary": null,
       "has_terrain": false,
-      "description_preview": "Tydz. 3 (szczyt bloku): Bakken 60\u2032, interwa\u0142y POD KONIEC sesji (start 2:16, po ok. 1700 kJ), bloki 2 i 4 na 55\u201360 rpm, najd\u0142u\u017csza sesja bloku. Bloki 265\u2013275 W, przerwy 6\u2032 180 W, siedz\u0105c. RZ\u0104DZI ODDECH: VE cel 95\u2013105, nigdy >107; BR \u226434. Kontrola kalibracji w pierwszej godzinie: przy 200 W VE 58\u201371; poza zakresem \u2192 steruj BR. VE >105 lub BR >34 \u2192 moc \u22125\u201310 W. Wcze\u015bniej g\u00f3rna Z2 205\u2013215 W, VE <87. \u017bywienie 90+ g/h od startu.\nWarmup\n- 5m ramp 105-210w intensity=warmup"
+      "description_preview": "Tydz. 3 (szczyt bloku): subVT2 60\u2032, interwa\u0142y POD KONIEC sesji (start 2:16, po ok. 1700 kJ), bloki 2 i 4 na 55\u201360 rpm, najd\u0142u\u017csza sesja bloku. Bloki 265\u2013275 W, przerwy 6\u2032 180 W, siedz\u0105c. RZ\u0104DZI ODDECH: VE cel 95\u2013105, nigdy >107; BR \u226434. Kontrola kalibracji w pierwszej godzinie: przy 200 W VE 58\u201371; poza zakresem \u2192 steruj BR. VE >105 lub BR >34 \u2192 moc \u22125\u201310 W. Wcze\u015bniej g\u00f3rna Z2 205\u2013215 W, VE <87. \u017bywienie 90+ g/h od startu.\nWarmup\n- 5m ramp 105-210w intensity=warmup"
     },
     {
       "id": 170402896,
@@ -3959,7 +3959,7 @@
     {
       "id": 170403062,
       "date": "2027-01-12",
-      "name": "Bakken A: 3\u00d715\u2032 (3:00)",
+      "name": "subVT2 A: 3\u00d715\u2032 (3:00)",
       "type": "WORKOUT",
       "sport_type": "Ride",
       "planned_tss": 159,
@@ -4116,8 +4116,8 @@
     "total_training_formatted": "7h42m",
     "total_tss": 454,
     "activities_count": 5,
-    "avg_hrv": 55.5,
-    "avg_resting_hr": 39.0
+    "avg_hrv": 57.1,
+    "avg_resting_hr": 38.9
   },
   "race_calendar": {
     "next_race": null,
