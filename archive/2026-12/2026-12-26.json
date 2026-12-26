@@ -71,7 +71,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-26T15:38:06.506656",
+    "last_updated": "2026-12-26T20:03:01.705980",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.139"
@@ -311,7 +311,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 14710,
+      "steps": 14911,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -724,7 +724,7 @@
     "p_max": 963,
     "power_model_source": "wellness.sportInfo",
     "vo2max": 59.0,
-    "calculation_timestamp": "2026-12-26T15:38:06.505724",
+    "calculation_timestamp": "2026-12-26T20:03:01.705279",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
@@ -3781,7 +3781,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 14710,
+      "steps": 14911,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -3872,7 +3872,7 @@
       "duration_formatted": "3h30m",
       "workout_summary": "5m [target not shown] | [repeat not summarized] | 5\u00d7(10m [target not shown] + 6m [target not shown]) | 5m [target not shown]",
       "has_terrain": false,
-      "description": "Tydz. 2: subVT2 50\u2032, interwa\u0142y POD KONIEC sesji (start 2:05, po ok. 1560 kJ). Bloki 265\u2013275 W, przerwy 6\u2032 180 W, siedz\u0105c. RZ\u0104DZI VE: cel 95\u2013105, nigdy >107 (VT2). VE stale >105 \u2192 moc \u22125\u201310 W. Kontrola pasa w pierwszej godzinie: przy 200 W VE zwykle 62\u201372; wyra\u017anie poza \u2192 popraw u\u0142o\u017cenie pasa. Wcze\u015bniej g\u00f3rna Z2 205\u2013215 W, VE <87. \u017bywienie 90+ g/h od startu.\n\nWarmup\n- 5m ramp 105-210w intensity=warmup\n\nMain Set 1x\n- 120m 205-215w intensity=interval\n\nMain Set 5x\n- 10m 265-275w intensity=interval\n- 6m 180w intensity=recovery\n\nCooldown\n- 5m ramp 180-90w intensity=cooldown"
+      "description": "Tydz. 2: subVT2 50\u2032, interwa\u0142y POD KONIEC sesji (start 2:05, po ok. 1560 kJ). Bloki 265\u2013275 W, przerwy 6\u2032 180 W, siedz\u0105c. RZ\u0104DZI VE: cel 95\u2013105, nigdy >107 (VT2). VE stale >105 \u2192 moc \u22125\u201310 W. Wcze\u015bniej g\u00f3rna Z2 205\u2013215 W, VE <87 (w przeliczeniu na 200 W zwykle 63\u201373). \u017bywienie 90+ g/h od startu.\n\nWarmup\n- 5m ramp 105-210w intensity=warmup\n\nMain Set 1x\n- 120m 205-215w intensity=interval\n\nMain Set 5x\n- 10m 265-275w intensity=interval\n- 6m 180w intensity=recovery\n\nCooldown\n- 5m ramp 180-90w intensity=cooldown"
     },
     {
       "id": 170402697,
@@ -3927,7 +3927,7 @@
       "duration_formatted": "3h30m",
       "workout_summary": null,
       "has_terrain": false,
-      "description": "Tydz. 2: subVT2 48\u2032, interwa\u0142y POD KONIEC sesji (start 2:13, po ok. 1660 kJ), bloki 2 i 4 na 45\u201350 rpm. Bloki 265\u2013275 W, przerwy 6\u2032 180 W, siedz\u0105c. RZ\u0104DZI VE: cel 95\u2013105, nigdy >107 (VT2). VE stale >105 \u2192 moc \u22125\u201310 W. Kontrola pasa w pierwszej godzinie: przy 200 W VE zwykle 62\u201372; wyra\u017anie poza \u2192 popraw u\u0142o\u017cenie pasa. Wcze\u015bniej g\u00f3rna Z2 205\u2013215 W, VE <87. \u017bywienie 90+ g/h od startu.\n\nWarmup\n- 5m ramp 105-210w intensity=warmup\n\nMain Set 1x\n- 128m 205-215w intensity=interval\n\nMain Set 2x\n- 12m 265-275w intensity=interval\n- 6m 180w intensity=recovery\n- 12m 265-275w 45-50rpm intensity=interval\n- 6m 180w intensity=recovery\n\nCooldown\n- 5m ramp 180-90w intensity=cooldown"
+      "description": "Tydz. 2: subVT2 48\u2032, interwa\u0142y POD KONIEC sesji (start 2:13, po ok. 1660 kJ), bloki 2 i 4 na 45\u201350 rpm. Bloki 265\u2013275 W, przerwy 6\u2032 180 W, siedz\u0105c. RZ\u0104DZI VE: cel 95\u2013105, nigdy >107 (VT2). VE stale >105 \u2192 moc \u22125\u201310 W. Wcze\u015bniej g\u00f3rna Z2 205\u2013215 W, VE <87 (w przeliczeniu na 200 W zwykle 63\u201373). \u017bywienie 90+ g/h od startu.\n\nWarmup\n- 5m ramp 105-210w intensity=warmup\n\nMain Set 1x\n- 128m 205-215w intensity=interval\n\nMain Set 2x\n- 12m 265-275w intensity=interval\n- 6m 180w intensity=recovery\n- 12m 265-275w 45-50rpm intensity=interval\n- 6m 180w intensity=recovery\n\nCooldown\n- 5m ramp 180-90w intensity=cooldown"
     },
     {
       "id": 170402702,
@@ -4074,7 +4074,7 @@
       "duration_formatted": "3h45m",
       "workout_summary": null,
       "has_terrain": false,
-      "description_preview": "Tydz. 3 (szczyt bloku): subVT2 60\u2032, interwa\u0142y POD KONIEC sesji (start 2:16, po ok. 1700 kJ), bloki 2 i 4 na 45\u201350 rpm, najd\u0142u\u017csza sesja bloku. Bloki 265\u2013275 W, przerwy 6\u2032 180 W, siedz\u0105c. RZ\u0104DZI VE: cel 95\u2013105, nigdy >107 (VT2). VE stale >105 \u2192 moc \u22125\u201310 W. Kontrola pasa w pierwszej godzinie: przy 200 W VE zwykle 62\u201372; wyra\u017anie poza \u2192 popraw u\u0142o\u017cenie pasa. Wcze\u015bniej g\u00f3rna Z2 205\u2013215 W, VE <87. \u017bywienie 90+ g/h od startu.\nWarmup\n- 5m ramp 105-210w intensity=warmup"
+      "description_preview": "Tydz. 3 (szczyt bloku): subVT2 60\u2032, interwa\u0142y POD KONIEC sesji (start 2:16, po ok. 1700 kJ), bloki 2 i 4 na 45\u201350 rpm, najd\u0142u\u017csza sesja bloku. Bloki 265\u2013275 W, przerwy 6\u2032 180 W, siedz\u0105c. RZ\u0104DZI VE: cel 95\u2013105, nigdy >107 (VT2). VE stale >105 \u2192 moc \u22125\u201310 W. Wcze\u015bniej g\u00f3rna Z2 205\u2013215 W, VE <87 (w przeliczeniu na 200 W zwykle 63\u201373). \u017bywienie 90+ g/h od startu.\nWarmup\n- 5m ramp 105-210w intensity=warmup"
     },
     {
       "id": 170402896,
