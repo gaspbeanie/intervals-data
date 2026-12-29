@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T19:57:00.883779",
+  "generated_at": "2026-12-29T02:53:19.176207",
   "schema_version": 1,
   "version": "3.139",
   "script_hash": "643c6e9c8b36",
@@ -2173,12 +2173,12 @@
         "source_icu_sync_date": "2026-12-26T15:15:56.312+00:00"
       },
       "streams": {
-        "attempts": 10,
+        "attempts": 11,
         "first_seen": "2026-12-26T15:38:04.264251",
-        "last_attempt": "2026-12-28T19:57:00.883779",
+        "last_attempt": "2026-12-29T02:53:19.176207",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-28T20:27:00.883779"
+        "next_retry_at": "2026-12-29T03:23:19.176207"
       }
     },
     "i229017915": {
@@ -2193,12 +2193,12 @@
         "source_icu_sync_date": "2026-12-28T17:38:08.133+00:00"
       },
       "streams": {
-        "attempts": 1,
+        "attempts": 2,
         "first_seen": "2026-12-28T19:57:00.883779",
-        "last_attempt": "2026-12-28T19:57:00.883779",
+        "last_attempt": "2026-12-29T02:53:19.176207",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-28T20:02:00.883779"
+        "next_retry_at": "2026-12-29T02:58:19.176207"
       }
     }
   }
