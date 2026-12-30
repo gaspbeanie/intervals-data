@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T00:22:33.788103",
+  "generated_at": "2026-12-30T07:07:11.463008",
   "schema_version": 1,
   "version": "3.139",
   "script_hash": "643c6e9c8b36",
@@ -2264,12 +2264,12 @@
         "source_icu_sync_date": "2026-12-28T17:38:08.133+00:00"
       },
       "streams": {
-        "attempts": 5,
+        "attempts": 6,
         "first_seen": "2026-12-28T19:57:00.883779",
-        "last_attempt": "2026-12-30T00:22:33.788103",
+        "last_attempt": "2026-12-30T07:07:11.463008",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-30T00:27:33.788103"
+        "next_retry_at": "2026-12-30T07:12:11.463008"
       }
     },
     "i229234416": {
@@ -2284,12 +2284,12 @@
         "source_icu_sync_date": "2026-12-29T07:29:08.461+00:00"
       },
       "streams": {
-        "attempts": 3,
+        "attempts": 4,
         "first_seen": "2026-12-29T10:44:17.296898",
-        "last_attempt": "2026-12-30T00:22:33.788103",
+        "last_attempt": "2026-12-30T07:07:11.463008",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-30T00:27:33.788103"
+        "next_retry_at": "2026-12-30T07:12:11.463008"
       }
     },
     "i229513363": {
@@ -2304,12 +2304,12 @@
         "source_icu_sync_date": "2026-12-29T18:06:50.945+00:00"
       },
       "streams": {
-        "attempts": 2,
+        "attempts": 3,
         "first_seen": "2026-12-29T18:42:37.264241",
-        "last_attempt": "2026-12-30T00:22:33.788103",
+        "last_attempt": "2026-12-30T07:07:11.463008",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-30T00:27:33.788103"
+        "next_retry_at": "2026-12-30T07:12:11.463008"
       }
     }
   }
