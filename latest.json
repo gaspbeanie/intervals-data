@@ -71,7 +71,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-30T07:07:12.047589",
+    "last_updated": "2026-12-30T15:01:17.595827",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.139"
@@ -182,7 +182,7 @@
   "history": {
     "available": true,
     "last_generated": "2026-12-18",
-    "age_days": 11,
+    "age_days": 12,
     "total_months": 35,
     "history_confidence": "high"
   },
@@ -719,7 +719,7 @@
     "p_max": 963,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-30T07:07:12.046132",
+    "calculation_timestamp": "2026-12-30T15:01:17.594440",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
